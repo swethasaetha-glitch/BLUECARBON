@@ -1,0 +1,37 @@
+{
+  "original_filename": "noaa-david_burdick-mangrove_forest.jpg",
+  "unique_filename": "20260206_141556_noaa-david_burdick-mangrove_forest.jpg",
+  "file_hash": "0dc6ff5e6fb8731391dba74df6d6098e4c7f00e85c241f1ff1e0fb6fda03482c",
+  "analysis_results": {
+    "filename": "20260206_141556_noaa-david_burdick-mangrove_forest.jpg",
+    "image_dimensions": "1200x758",
+    "upload_time": "2026-02-06T14:16:03.034961",
+    "ecosystem_type": "mangrove",
+    "vegetation_detected": true,
+    "trees_detected": 25,
+    "vegetation_coverage": 90,
+    "estimated_co2_kg": 534.38,
+    "carbon_credits": 0.534375,
+    "health_metrics": {
+      "vegetation_health_score": 95,
+      "coverage_percentage": 90
+    },
+    "analysis_details": {
+      "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+      "analysis_notes": "The image clearly shows a dense mangrove forest with numerous trees whose roots are partially submerged in water. The foliage appears lush and green, indicating good health. The ecosystem is dominated by this type of vegetation, with water channels running through it.",
+      "api_used": "gemini",
+      "ai_models_used": [
+        "GEMINI Vision Model"
+      ]
+    },
+    "confidence_score": 98,
+    "approved": false,
+    "farmer_address": "bluecarbon_jq3h2zptt5179d0k",
+    "submission_id": "d0b6c168-920e-4de8-92af-4a5e96ebd1a0"
+  },
+  "timestamp": "2026-02-06T14:16:03.088495",
+  "version": "3.0_API_BASED",
+  "ai_models_used": [
+    "GEMINI Vision Model"
+  ]
+}

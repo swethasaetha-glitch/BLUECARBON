@@ -1,0 +1,37 @@
+{
+  "original_filename": "AdobeStock_438880734.jpg",
+  "unique_filename": "20260206_140900_AdobeStock_438880734.jpg",
+  "file_hash": "6e2f3c236bdee9eb900e0eb4095848e8e075e9897353253bb83a381a32a32e9a",
+  "analysis_results": {
+    "filename": "20260206_140900_AdobeStock_438880734.jpg",
+    "image_dimensions": "3000x2000",
+    "upload_time": "2026-02-06T14:09:27.283371",
+    "ecosystem_type": "mangrove",
+    "vegetation_detected": true,
+    "trees_detected": 30,
+    "vegetation_coverage": 90,
+    "estimated_co2_kg": 641.25,
+    "carbon_credits": 0.64125,
+    "health_metrics": {
+      "vegetation_health_score": 95,
+      "coverage_percentage": 90
+    },
+    "analysis_details": {
+      "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+      "analysis_notes": "The image clearly depicts a dense mangrove forest with prominent prop roots extending into the water. The vegetation appears healthy and vibrant, indicating a thriving ecosystem. The water body is calm with reflections of the mangrove trees, characteristic of a mangrove swamp.",
+      "api_used": "gemini",
+      "ai_models_used": [
+        "GEMINI Vision Model"
+      ]
+    },
+    "confidence_score": 98,
+    "approved": false,
+    "farmer_address": "bluecarbon_jq3h2zptt5179d0k",
+    "submission_id": "facfc922-fbfa-4133-8f7e-8fbc5a49eec0"
+  },
+  "timestamp": "2026-02-06T14:09:27.323673",
+  "version": "3.0_API_BASED",
+  "ai_models_used": [
+    "GEMINI Vision Model"
+  ]
+}

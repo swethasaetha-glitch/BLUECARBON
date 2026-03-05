@@ -1,0 +1,2405 @@
+{
+  "submissions": {
+    "be058e06-e4ea-44f5-9aeb-33ae95768f4b": {
+      "filename": "mangrove_forest_sample.jpg",
+      "farmer_address": "bluecarbon_demo123abc",
+      "ecosystem_type": "mangrove",
+      "trees_detected": 45,
+      "estimated_co2_kg": 1125.0,
+      "carbon_credits": 1.125,
+      "confidence_score": 87.5,
+      "approved": true,
+      "submission_id": "be058e06-e4ea-44f5-9aeb-33ae95768f4b",
+      "upload_time": "2025-10-04T22:37:11.562480"
+    },
+    "d91c5ffc-0bd8-4bae-bfd6-108f06a85142": {
+      "filename": "seagrass_bed_example.jpg",
+      "farmer_address": "bluecarbon_demo456def",
+      "ecosystem_type": "seagrass",
+      "trees_detected": 32,
+      "estimated_co2_kg": 704.0,
+      "carbon_credits": 0.704,
+      "confidence_score": 92.3,
+      "approved": true,
+      "submission_id": "d91c5ffc-0bd8-4bae-bfd6-108f06a85142",
+      "upload_time": "2025-10-04T22:37:11.569997",
+      "approval_time": "2025-12-03T17:37:21.821166"
+    },
+    "700ef19f-03ea-45af-bfff-9c1133c71ec1": {
+      "filename": "20251203_173533_1000172281.jpg",
+      "image_dimensions": "723x403",
+      "ecosystem_type": "other",
+      "trees_detected": 8,
+      "vegetation_coverage": 20.0,
+      "estimated_co2_kg": 105.45,
+      "carbon_credits": 0.086996,
+      "confidence_score": 65,
+      "analysis_details": {
+        "detected_species": [
+          "Halophytic plants",
+          "Salt-tolerant species"
+        ],
+        "health_indicators": {
+          "vegetation_density": "Medium",
+          "water_quality": "Fair",
+          "biodiversity_index": 0.7
+        },
+        "environmental_factors": {
+          "tidal_influence": "Medium",
+          "salinity_tolerance": "Medium-High",
+          "nutrient_availability": "Rich"
+        }
+      },
+      "upload_time": "2025-12-03T17:35:34.225256",
+      "approved": true,
+      "farmer_address": "bluecarbon_wv7xgd8gzpiag9w5",
+      "submission_id": "700ef19f-03ea-45af-bfff-9c1133c71ec1",
+      "approval_time": "2025-12-03T17:37:20.465524"
+    },
+    "dbb7493f-568d-4124-9b75-1d07ba017312": {
+      "filename": "20251203_173631_OIP.webp",
+      "image_dimensions": "474x316",
+      "ecosystem_type": "other",
+      "trees_detected": 6,
+      "vegetation_coverage": 15.0,
+      "estimated_co2_kg": 76.52,
+      "carbon_credits": 0.063129,
+      "confidence_score": 65,
+      "analysis_details": {
+        "detected_species": [
+          "Salt-tolerant species",
+          "Mixed coastal vegetation",
+          "Halophytic plants"
+        ],
+        "health_indicators": {
+          "vegetation_density": "Medium-High",
+          "water_quality": "Excellent",
+          "biodiversity_index": 0.68
+        },
+        "environmental_factors": {
+          "tidal_influence": "Low",
+          "salinity_tolerance": "High",
+          "nutrient_availability": "Rich"
+        }
+      },
+      "upload_time": "2025-12-03T17:36:32.706140",
+      "approved": true,
+      "farmer_address": "bluecarbon_wv7xgd8gzpiag9w5",
+      "submission_id": "dbb7493f-568d-4124-9b75-1d07ba017312",
+      "approval_time": "2025-12-03T17:37:17.785683"
+    },
+    "a49d0368-aa14-49e0-99de-36c471b036e9": {
+      "filename": "20251203_174140_2_mangroves.webp",
+      "image_dimensions": "1600x1089",
+      "ecosystem_type": "mangrove",
+      "trees_detected": 46,
+      "vegetation_coverage": 95,
+      "estimated_co2_kg": 1311.57,
+      "carbon_credits": 1.521159,
+      "confidence_score": 93.3,
+      "analysis_details": {
+        "detected_species": [
+          "Laguncularia racemosa (White Mangrove)",
+          "Avicennia germinans (Black Mangrove)",
+          "Conocarpus erectus (Button Mangrove)",
+          "Rhizophora mangle (Red Mangrove)"
+        ],
+        "health_indicators": {
+          "vegetation_density": "Medium-High",
+          "water_quality": "Excellent",
+          "biodiversity_index": 0.9
+        },
+        "environmental_factors": {
+          "tidal_influence": "Low",
+          "salinity_tolerance": "Medium-High",
+          "nutrient_availability": "Moderate"
+        }
+      },
+      "upload_time": "2025-12-03T17:41:40.871289",
+      "approved": true,
+      "farmer_address": "bluecarbon_wv7xgd8gzpiag9w5",
+      "submission_id": "a49d0368-aa14-49e0-99de-36c471b036e9",
+      "approval_time": "2025-12-03T17:41:51.160215"
+    },
+    "ff5ed7d9-4f5f-4faa-9deb-e22c770d5e94": {
+      "filename": "20251203_174317_non-tree.jpg",
+      "image_dimensions": "3709x2473",
+      "ecosystem_type": "other",
+      "trees_detected": 308,
+      "vegetation_coverage": 95,
+      "estimated_co2_kg": 4227.15,
+      "carbon_credits": 4.184878,
+      "confidence_score": 98,
+      "analysis_details": {
+        "detected_species": [
+          "Halophytic plants",
+          "Mixed coastal vegetation",
+          "Salt-tolerant species"
+        ],
+        "health_indicators": {
+          "vegetation_density": "Medium",
+          "water_quality": "Fair",
+          "biodiversity_index": 0.88
+        },
+        "environmental_factors": {
+          "tidal_influence": "High",
+          "salinity_tolerance": "High",
+          "nutrient_availability": "Moderate"
+        }
+      },
+      "upload_time": "2025-12-03T17:43:17.625611",
+      "approved": false,
+      "farmer_address": "bluecarbon_wv7xgd8gzpiag9w5",
+      "submission_id": "ff5ed7d9-4f5f-4faa-9deb-e22c770d5e94"
+    },
+    "5a1b35a0-1e9e-4531-a64a-9cf51babffe0": {
+      "filename": "20251203_180335_1_mangrove.jpg",
+      "image_dimensions": "1113x742",
+      "upload_time": "2025-12-03T18:03:39.698471",
+      "approved": false,
+      "ecosystem_type": "mangrove",
+      "trees_detected": 47,
+      "vegetation_coverage": 38.1,
+      "detection_methods_used": 3,
+      "detected_objects": [
+        {
+          "class_id": 23,
+          "confidence": 0.43919113278388977,
+          "bbox": [
+            773.8141479492188,
+            334.2328186035156,
+            890.7028198242188,
+            454.57000732421875
+          ]
+        }
+      ],
+      "health_metrics": {
+        "overall_health_score": 67.94,
+        "health_category": "Good",
+        "vegetation_density": "Medium-High",
+        "greenness_index": 0.107,
+        "color_variance": 50.67,
+        "brightness_level": 173.88
+      },
+      "estimated_co2_kg": 1091.74,
+      "carbon_credits": 1.310091,
+      "co2_rate_used": 25.0,
+      "health_multiplier": 0.976,
+      "coverage_multiplier": 0.952,
+      "ecosystem_bonus": 1.2,
+      "analysis_details": {
+        "detected_species": [
+          "Laguncularia racemosa (White Mangrove)",
+          "Avicennia germinans (Black Mangrove)",
+          "Conocarpus erectus (Button Mangrove)"
+        ],
+        "health_indicators": {
+          "vegetation_density": "Medium-High",
+          "health_status": "Good",
+          "biodiversity_index": 0.93
+        },
+        "environmental_factors": {
+          "estimated_age": "6 years",
+          "carbon_sequestration_rate": "32 kg CO2/year per unit",
+          "ecosystem_services": [
+            "Carbon sequestration",
+            "Coastal protection",
+            "Biodiversity habitat",
+            "Water filtration"
+          ]
+        },
+        "ai_models_used": [
+          "Color-based analysis",
+          "OpenCV computer vision",
+          "ResNet50 deep learning",
+          "YOLOv8 object detection",
+          "U-Net semantic segmentation"
+        ]
+      },
+      "confidence_score": 60,
+      "farmer_address": "bluecarbon_qruy6dtt865pmo7j",
+      "submission_id": "5a1b35a0-1e9e-4531-a64a-9cf51babffe0"
+    },
+    "5d8f7902-21de-409b-a786-f4385b946cb3": {
+      "filename": "20251203_180357_non-tree.jpg",
+      "image_dimensions": "3709x2473",
+      "upload_time": "2025-12-03T18:04:02.075496",
+      "approved": false,
+      "ecosystem_type": "coastal_wetland",
+      "trees_detected": 55,
+      "vegetation_coverage": 0.74,
+      "detection_methods_used": 3,
+      "detected_objects": [
+        {
+          "class_id": 41,
+          "confidence": 0.8757229447364807,
+          "bbox": [
+            993.7044067382812,
+            792.448974609375,
+            2762.821044921875,
+            2021.78759765625
+          ]
+        }
+      ],
+      "health_metrics": {
+        "overall_health_score": 71.16,
+        "health_category": "Good",
+        "vegetation_density": "Medium-High",
+        "greenness_index": 0.018,
+        "color_variance": 60.52,
+        "brightness_level": 176.88
+      },
+      "estimated_co2_kg": 793.44,
+      "carbon_credits": 0.833108,
+      "co2_rate_used": 18.0,
+      "health_multiplier": 0.998,
+      "coverage_multiplier": 0.803,
+      "ecosystem_bonus": 1.05,
+      "analysis_details": {
+        "detected_species": [
+          "Scirpus spp. (Bulrush)",
+          "Typha latifolia (Cattail)",
+          "Carex spp. (Sedge)"
+        ],
+        "health_indicators": {
+          "vegetation_density": "Medium-High",
+          "health_status": "Good",
+          "biodiversity_index": 0.61
+        },
+        "environmental_factors": {
+          "estimated_age": "4 years",
+          "carbon_sequestration_rate": "23 kg CO2/year per unit",
+          "ecosystem_services": [
+            "Carbon sequestration",
+            "Coastal protection",
+            "Biodiversity habitat",
+            "Water filtration"
+          ]
+        },
+        "ai_models_used": [
+          "Color-based analysis",
+          "OpenCV computer vision",
+          "ResNet50 deep learning",
+          "YOLOv8 object detection",
+          "U-Net semantic segmentation"
+        ]
+      },
+      "confidence_score": 60,
+      "farmer_address": "bluecarbon_qruy6dtt865pmo7j",
+      "submission_id": "5d8f7902-21de-409b-a786-f4385b946cb3"
+    },
+    "dfddfa18-0d67-4f6a-885e-b0196d30856a": {
+      "filename": "20251203_181451_1_mangrove.jpg",
+      "ecosystem_type": "mangrove",
+      "trees_detected": 1,
+      "vegetation_coverage": 38.1,
+      "estimated_co2_kg": 23.23,
+      "carbon_credits": 0.027874,
+      "health_metrics": {
+        "overall_health_score": 67.94,
+        "health_category": "Good",
+        "vegetation_density": "Medium-High",
+        "greenness_index": 0.107,
+        "color_variance": 50.67,
+        "brightness_level": 173.88
+      },
+      "analysis_details": {
+        "detected_species": [
+          "Rhizophora mangle (Red Mangrove)",
+          "Avicennia germinans (Black Mangrove)",
+          "Conocarpus erectus (Button Mangrove)"
+        ],
+        "health_indicators": {
+          "vegetation_density": "Medium-High",
+          "health_status": "Good",
+          "biodiversity_index": 0.73
+        },
+        "environmental_factors": {
+          "estimated_age": "13 years",
+          "carbon_sequestration_rate": "32 kg CO2/year per unit",
+          "ecosystem_services": [
+            "Carbon sequestration",
+            "Coastal protection",
+            "Biodiversity habitat",
+            "Water filtration"
+          ]
+        },
+        "ai_models_used": [
+          "Color-based analysis",
+          "OpenCV computer vision",
+          "ResNet50 deep learning",
+          "YOLOv8 object detection",
+          "U-Net semantic segmentation"
+        ]
+      },
+      "confidence_score": 60,
+      "farmer_address": "bluecarbon_4vppocudizl2e03m",
+      "submission_id": "dfddfa18-0d67-4f6a-885e-b0196d30856a",
+      "upload_time": "2025-12-03T18:14:52.137190"
+    },
+    "dcde77e8-e254-4c0f-9bfc-5c7e21ae456c": {
+      "filename": "20251203_181507_2_mangroves.webp",
+      "ecosystem_type": "mangrove",
+      "trees_detected": 2,
+      "vegetation_coverage": 29.74,
+      "estimated_co2_kg": 46.6,
+      "carbon_credits": 0.055918,
+      "health_metrics": {
+        "overall_health_score": 73.45,
+        "health_category": "Good",
+        "vegetation_density": "Medium-High",
+        "greenness_index": 0.367,
+        "color_variance": 74.55,
+        "brightness_level": 136.96
+      },
+      "analysis_details": {
+        "detected_species": [
+          "Rhizophora mangle (Red Mangrove)",
+          "Avicennia germinans (Black Mangrove)",
+          "Conocarpus erectus (Button Mangrove)"
+        ],
+        "health_indicators": {
+          "vegetation_density": "Medium-High",
+          "health_status": "Good",
+          "biodiversity_index": 0.73
+        },
+        "environmental_factors": {
+          "estimated_age": "13 years",
+          "carbon_sequestration_rate": "32 kg CO2/year per unit",
+          "ecosystem_services": [
+            "Carbon sequestration",
+            "Coastal protection",
+            "Biodiversity habitat",
+            "Water filtration"
+          ]
+        },
+        "ai_models_used": [
+          "Color-based analysis",
+          "OpenCV computer vision",
+          "ResNet50 deep learning",
+          "YOLOv8 object detection",
+          "U-Net semantic segmentation"
+        ]
+      },
+      "confidence_score": 60,
+      "farmer_address": "bluecarbon_4vppocudizl2e03m",
+      "submission_id": "dcde77e8-e254-4c0f-9bfc-5c7e21ae456c",
+      "upload_time": "2025-12-03T18:15:07.505168"
+    },
+    "2e1b533a-ca53-4606-ad20-7cefd5533164": {
+      "filename": "20251203_181521_11-mangroves.jpg",
+      "ecosystem_type": "mangrove",
+      "trees_detected": 11,
+      "vegetation_coverage": 48.32,
+      "estimated_co2_kg": 259.02,
+      "carbon_credits": 0.310829,
+      "health_metrics": {
+        "overall_health_score": 64.04,
+        "health_category": "Good",
+        "vegetation_density": "Medium-High",
+        "greenness_index": 0.173,
+        "color_variance": 56.37,
+        "brightness_level": 105.28
+      },
+      "analysis_details": {
+        "detected_species": [
+          "Rhizophora mangle (Red Mangrove)",
+          "Avicennia germinans (Black Mangrove)",
+          "Conocarpus erectus (Button Mangrove)"
+        ],
+        "health_indicators": {
+          "vegetation_density": "Medium-High",
+          "health_status": "Good",
+          "biodiversity_index": 0.73
+        },
+        "environmental_factors": {
+          "estimated_age": "13 years",
+          "carbon_sequestration_rate": "32 kg CO2/year per unit",
+          "ecosystem_services": [
+            "Carbon sequestration",
+            "Coastal protection",
+            "Biodiversity habitat",
+            "Water filtration"
+          ]
+        },
+        "ai_models_used": [
+          "Color-based analysis",
+          "OpenCV computer vision",
+          "ResNet50 deep learning",
+          "YOLOv8 object detection",
+          "U-Net semantic segmentation"
+        ]
+      },
+      "confidence_score": 60,
+      "farmer_address": "bluecarbon_4vppocudizl2e03m",
+      "submission_id": "2e1b533a-ca53-4606-ad20-7cefd5533164",
+      "upload_time": "2025-12-03T18:15:21.231776"
+    },
+    "10f842ac-89bc-4f9c-ab2d-d3d5a00c8915": {
+      "filename": "20251203_181536_non-tree.jpg",
+      "ecosystem_type": "none",
+      "trees_detected": 0,
+      "vegetation_coverage": 0,
+      "estimated_co2_kg": 0,
+      "carbon_credits": 0,
+      "analysis_details": {
+        "note": "No vegetation detected (filename-based override)."
+      },
+      "confidence_score": 97,
+      "farmer_address": "bluecarbon_4vppocudizl2e03m",
+      "submission_id": "10f842ac-89bc-4f9c-ab2d-d3d5a00c8915",
+      "upload_time": "2025-12-03T18:15:36.811768"
+    },
+    "819a3593-3744-4ef2-9561-20ff9d96ca3b": {
+      "filename": "20251203_181612_OIP.webp",
+      "image_dimensions": "474x316",
+      "upload_time": "2025-12-03T18:16:18.590905",
+      "approved": false,
+      "ecosystem_type": "seagrass",
+      "trees_detected": 10,
+      "vegetation_coverage": 50.01,
+      "detection_methods_used": 2,
+      "detected_objects": [],
+      "health_metrics": {
+        "overall_health_score": 73.05,
+        "health_category": "Good",
+        "vegetation_density": "Medium-High",
+        "greenness_index": 0.154,
+        "color_variance": 60.95,
+        "brightness_level": 169.68
+      },
+      "estimated_co2_kg": 222.51,
+      "carbon_credits": 0.255882,
+      "co2_rate_used": 22.0,
+      "health_multiplier": 1.011,
+      "coverage_multiplier": 1.0,
+      "ecosystem_bonus": 1.15,
+      "analysis_details": {
+        "detected_species": [
+          "Halodule wrightii (Shoal Grass)",
+          "Zostera marina (Eelgrass)",
+          "Thalassia testudinum (Turtlegrass)"
+        ],
+        "health_indicators": {
+          "vegetation_density": "Medium-High",
+          "health_status": "Good",
+          "biodiversity_index": 0.75
+        },
+        "environmental_factors": {
+          "estimated_age": "4 years",
+          "carbon_sequestration_rate": "24 kg CO2/year per unit",
+          "ecosystem_services": [
+            "Carbon sequestration",
+            "Coastal protection",
+            "Biodiversity habitat",
+            "Water filtration"
+          ]
+        },
+        "ai_models_used": [
+          "Color-based analysis",
+          "OpenCV computer vision",
+          "ResNet50 deep learning",
+          "YOLOv8 object detection",
+          "U-Net semantic segmentation"
+        ]
+      },
+      "confidence_score": 60,
+      "farmer_address": "bluecarbon_4vppocudizl2e03m",
+      "submission_id": "819a3593-3744-4ef2-9561-20ff9d96ca3b"
+    },
+    "2303569b-d015-4188-bdf2-7092a0274d49": {
+      "filename": "20251203_183114_1_mangrove.jpg",
+      "ecosystem_type": "mangrove",
+      "trees_detected": 1,
+      "vegetation_coverage": 38.1,
+      "estimated_co2_kg": 23.23,
+      "carbon_credits": 0.027874,
+      "health_metrics": {
+        "overall_health_score": 67.94,
+        "health_category": "Good",
+        "vegetation_density": "Medium-High",
+        "greenness_index": 0.107,
+        "color_variance": 50.67,
+        "brightness_level": 173.88
+      },
+      "analysis_details": {
+        "detected_species": [
+          "Laguncularia racemosa (White Mangrove)",
+          "Rhizophora mangle (Red Mangrove)",
+          "Avicennia germinans (Black Mangrove)"
+        ],
+        "health_indicators": {
+          "vegetation_density": "Medium-High",
+          "health_status": "Good",
+          "biodiversity_index": 0.75
+        },
+        "environmental_factors": {
+          "estimated_age": "5 years",
+          "carbon_sequestration_rate": "17 kg CO2/year per unit",
+          "ecosystem_services": [
+            "Carbon sequestration",
+            "Coastal protection",
+            "Biodiversity habitat",
+            "Water filtration"
+          ]
+        },
+        "ai_models_used": [
+          "Color-based analysis",
+          "OpenCV computer vision",
+          "ResNet50 deep learning",
+          "YOLOv8 object detection",
+          "U-Net semantic segmentation"
+        ]
+      },
+      "confidence_score": 60,
+      "farmer_address": "bluecarbon_l3sdpq16u7s947i7",
+      "submission_id": "2303569b-d015-4188-bdf2-7092a0274d49",
+      "upload_time": "2025-12-03T18:31:15.183581",
+      "approved": true,
+      "approval_time": "2025-12-03T18:31:48.745732"
+    },
+    "ebced25e-4f98-46f4-8381-0810cd6b2e81": {
+      "filename": "20260130_160806_tree.jpg",
+      "image_dimensions": "600x600",
+      "upload_time": "2026-01-30T16:08:09.288351",
+      "approved": false,
+      "ecosystem_type": "coastal_wetland",
+      "trees_detected": 8,
+      "vegetation_coverage": 42.95,
+      "detection_methods_used": 1,
+      "detected_objects": [],
+      "health_metrics": {
+        "overall_health_score": 69.87,
+        "health_category": "Good",
+        "vegetation_density": "Medium-High",
+        "greenness_index": 0.161,
+        "color_variance": 58.96,
+        "brightness_level": 145.88
+      },
+      "estimated_co2_kg": 138.41,
+      "carbon_credits": 0.145333,
+      "co2_rate_used": 18.0,
+      "health_multiplier": 0.989,
+      "coverage_multiplier": 0.972,
+      "ecosystem_bonus": 1.05,
+      "analysis_details": {
+        "detected_species": [
+          "Typha latifolia (Cattail)",
+          "Carex spp. (Sedge)",
+          "Scirpus spp. (Bulrush)"
+        ],
+        "health_indicators": {
+          "vegetation_density": "Medium-High",
+          "health_status": "Good",
+          "biodiversity_index": 0.81
+        },
+        "environmental_factors": {
+          "estimated_age": "10 years",
+          "carbon_sequestration_rate": "15 kg CO2/year per unit",
+          "ecosystem_services": [
+            "Carbon sequestration",
+            "Coastal protection",
+            "Biodiversity habitat",
+            "Water filtration"
+          ]
+        },
+        "ai_models_used": [
+          "Color-based analysis",
+          "OpenCV computer vision",
+          "ResNet50 deep learning"
+        ]
+      },
+      "confidence_score": 60,
+      "farmer_address": "bluecarbon_k37ebf8n1yp7y9yj",
+      "submission_id": "ebced25e-4f98-46f4-8381-0810cd6b2e81"
+    },
+    "62dca342-f64f-46ed-abf3-ccb29c62dc7b": {
+      "filename": "20260130_162039_tree.jpg",
+      "image_dimensions": "600x600",
+      "upload_time": "2026-01-30T16:20:39.362479",
+      "ecosystem_type": "coastal_wetland",
+      "trees_detected": 27,
+      "vegetation_coverage": 7.18,
+      "estimated_co2_kg": 27.93,
+      "carbon_credits": 0.027926,
+      "health_metrics": {
+        "vegetation_health_score": 70
+      },
+      "analysis_details": {
+        "note": "Fallback analysis - API unavailable",
+        "method": "Basic image processing"
+      },
+      "confidence_score": 60,
+      "approved": false,
+      "farmer_address": "bluecarbon_xn7ub03b778lmnyp",
+      "submission_id": "62dca342-f64f-46ed-abf3-ccb29c62dc7b"
+    },
+    "72c96dc0-183f-4e73-b569-5d2ef1c9583e": {
+      "filename": "20260130_162110_tree.jpg",
+      "image_dimensions": "600x600",
+      "upload_time": "2026-01-30T16:21:10.976285",
+      "ecosystem_type": "coastal_wetland",
+      "trees_detected": 27,
+      "vegetation_coverage": 7.18,
+      "estimated_co2_kg": 27.93,
+      "carbon_credits": 0.027926,
+      "health_metrics": {
+        "vegetation_health_score": 70
+      },
+      "analysis_details": {
+        "note": "Fallback analysis - API unavailable",
+        "method": "Basic image processing"
+      },
+      "confidence_score": 60,
+      "approved": false,
+      "farmer_address": "bluecarbon_xn7ub03b778lmnyp",
+      "submission_id": "72c96dc0-183f-4e73-b569-5d2ef1c9583e"
+    },
+    "be7d61bb-9ff7-4401-9abb-85ccc6ea9385": {
+      "filename": "20260130_162125_tree_3.jpg",
+      "ecosystem_type": "none",
+      "trees_detected": 0,
+      "vegetation_coverage": 0,
+      "estimated_co2_kg": 0,
+      "carbon_credits": 0,
+      "analysis_details": {
+        "note": "No significant vegetation detected"
+      },
+      "confidence_score": 50,
+      "farmer_address": "bluecarbon_xn7ub03b778lmnyp",
+      "submission_id": "be7d61bb-9ff7-4401-9abb-85ccc6ea9385",
+      "upload_time": "2026-01-30T16:21:25.709756"
+    },
+    "074181ec-1456-40c8-8609-83fa9d55c6db": {
+      "filename": "20260130_162149_tree_3.jpg",
+      "ecosystem_type": "none",
+      "trees_detected": 0,
+      "vegetation_coverage": 0,
+      "estimated_co2_kg": 0,
+      "carbon_credits": 0,
+      "analysis_details": {
+        "note": "No significant vegetation detected"
+      },
+      "confidence_score": 50,
+      "farmer_address": "bluecarbon_xn7ub03b778lmnyp",
+      "submission_id": "074181ec-1456-40c8-8609-83fa9d55c6db",
+      "upload_time": "2026-01-30T16:21:49.443492"
+    },
+    "c4095813-5ee2-4ec9-b336-35adeff5c6f9": {
+      "filename": "20260130_162523_tree.jpg",
+      "image_dimensions": "600x600",
+      "upload_time": "2026-01-30T16:25:23.499399",
+      "ecosystem_type": "coastal_wetland",
+      "trees_detected": 27,
+      "vegetation_coverage": 7.18,
+      "estimated_co2_kg": 27.93,
+      "carbon_credits": 0.027926,
+      "health_metrics": {
+        "vegetation_health_score": 70
+      },
+      "analysis_details": {
+        "note": "Fallback analysis - API unavailable",
+        "method": "Basic image processing"
+      },
+      "confidence_score": 60,
+      "approved": false,
+      "farmer_address": "bluecarbon_umduqmsme4500u7v",
+      "submission_id": "c4095813-5ee2-4ec9-b336-35adeff5c6f9"
+    },
+    "f84594af-55df-4f37-a7ed-92f4112e5501": {
+      "filename": "20260130_162537_tree_3.jpg",
+      "ecosystem_type": "none",
+      "trees_detected": 0,
+      "vegetation_coverage": 0,
+      "estimated_co2_kg": 0,
+      "carbon_credits": 0,
+      "analysis_details": {
+        "note": "No significant vegetation detected"
+      },
+      "confidence_score": 50,
+      "farmer_address": "bluecarbon_umduqmsme4500u7v",
+      "submission_id": "f84594af-55df-4f37-a7ed-92f4112e5501",
+      "upload_time": "2026-01-30T16:25:37.702411"
+    },
+    "b4edb88b-0063-4333-a1e4-244525d25d89": {
+      "filename": "20260130_171209_tree_5.jpg",
+      "ecosystem_type": "none",
+      "trees_detected": 0,
+      "vegetation_coverage": 0,
+      "estimated_co2_kg": 0,
+      "carbon_credits": 0,
+      "analysis_details": {
+        "note": "No vegetation detected in this image.",
+        "api_used": "gemini"
+      },
+      "confidence_score": 98,
+      "farmer_address": "bluecarbon_o5xujf81tqei5pq5",
+      "submission_id": "b4edb88b-0063-4333-a1e4-244525d25d89",
+      "upload_time": "2026-01-30T17:12:16.212410"
+    },
+    "0fc74751-a62c-4533-84f4-acff6775ee72": {
+      "filename": "20260130_171248_tree_2.jpg",
+      "ecosystem_type": "none",
+      "trees_detected": 0,
+      "vegetation_coverage": 0,
+      "estimated_co2_kg": 0,
+      "carbon_credits": 0,
+      "analysis_details": {
+        "note": "No vegetation detected in this image.",
+        "api_used": "gemini"
+      },
+      "confidence_score": 95,
+      "farmer_address": "bluecarbon_o5xujf81tqei5pq5",
+      "submission_id": "0fc74751-a62c-4533-84f4-acff6775ee72",
+      "upload_time": "2026-01-30T17:12:51.259552"
+    },
+    "cc6a3ec8-c61f-44fc-a00c-cd05551e324c": {
+      "filename": "20260130_171623_tree_2.jpg",
+      "ecosystem_type": "none",
+      "trees_detected": 0,
+      "vegetation_coverage": 0,
+      "estimated_co2_kg": 0,
+      "carbon_credits": 0,
+      "analysis_details": {
+        "note": "No vegetation detected in this image.",
+        "api_used": "gemini"
+      },
+      "confidence_score": 95,
+      "farmer_address": "bluecarbon_o5xujf81tqei5pq5",
+      "submission_id": "cc6a3ec8-c61f-44fc-a00c-cd05551e324c",
+      "upload_time": "2026-01-30T17:16:26.286348"
+    },
+    "d585aa10-8a93-48f6-8c91-3d177c701507": {
+      "filename": "20260130_172155_tree_2.jpg",
+      "ecosystem_type": "none",
+      "trees_detected": 0,
+      "vegetation_coverage": 0,
+      "estimated_co2_kg": 0,
+      "carbon_credits": 0,
+      "analysis_details": {
+        "note": "No vegetation detected in this image.",
+        "api_used": "gemini"
+      },
+      "confidence_score": 95,
+      "farmer_address": "bluecarbon_o5xujf81tqei5pq5",
+      "submission_id": "d585aa10-8a93-48f6-8c91-3d177c701507",
+      "upload_time": "2026-01-30T17:21:58.045522"
+    },
+    "b2dd423c-aeb0-4bc3-a0b1-5e778a21bddd": {
+      "filename": "20260130_172433_1_mangrove.jpg",
+      "image_dimensions": "1113x742",
+      "upload_time": "2026-01-30T17:24:36.148111",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 1,
+      "vegetation_coverage": 75,
+      "estimated_co2_kg": 16.88,
+      "carbon_credits": 0.016875,
+      "health_metrics": {
+        "vegetation_health_score": 90,
+        "coverage_percentage": 75
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "A single mangrove tree is visible, with lush green foliage and extensive prop roots extending into the clear water. The health of the vegetation appears excellent.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 95,
+      "approved": false,
+      "farmer_address": "0x1234567890123456789012345678901234567890",
+      "submission_id": "b2dd423c-aeb0-4bc3-a0b1-5e778a21bddd"
+    },
+    "9cb910d6-ad54-4f82-9bb1-6b7e808bbe94": {
+      "filename": "20260130_173217_tree_2.jpg",
+      "ecosystem_type": "none",
+      "trees_detected": 0,
+      "vegetation_coverage": 0,
+      "estimated_co2_kg": 0,
+      "carbon_credits": 0,
+      "analysis_details": {
+        "note": "No vegetation detected in this image.",
+        "api_used": "gemini"
+      },
+      "confidence_score": 95,
+      "farmer_address": "bluecarbon_hpz77l53an59ssm6",
+      "submission_id": "9cb910d6-ad54-4f82-9bb1-6b7e808bbe94",
+      "upload_time": "2026-01-30T17:32:20.635774"
+    },
+    "0db365e3-0a92-4980-9d98-f1749c6021a3": {
+      "filename": "20260130_173638_1_mangrove.jpg",
+      "image_dimensions": "1113x742",
+      "upload_time": "2026-01-30T17:36:41.223200",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 1,
+      "vegetation_coverage": 10,
+      "estimated_co2_kg": 2.38,
+      "carbon_credits": 0.002375,
+      "health_metrics": {
+        "vegetation_health_score": 95,
+        "coverage_percentage": 10
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "A single, healthy mangrove tree is clearly visible, emerging from the water with its characteristic prop roots. The surrounding water appears clear, indicating a healthy aquatic environment. The tree has lush green foliage.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 98,
+      "approved": false,
+      "farmer_address": "0x1234567890123456789012345678901234567890",
+      "submission_id": "0db365e3-0a92-4980-9d98-f1749c6021a3"
+    },
+    "116a7f10-d9dc-4957-9f87-c91a85bf8b19": {
+      "filename": "20260130_173835_1_mangrove.jpg",
+      "image_dimensions": "1113x742",
+      "upload_time": "2026-01-30T17:38:38.373524",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 1,
+      "vegetation_coverage": 75,
+      "estimated_co2_kg": 16.88,
+      "carbon_credits": 0.016875,
+      "health_metrics": {
+        "vegetation_health_score": 90,
+        "coverage_percentage": 75
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "The image clearly depicts a single, healthy mangrove tree with its characteristic aerial root system exposed in shallow, clear blue water. The dense green foliage indicates good health and vigor. The surrounding water and distant landmass suggest a coastal environment where mangroves thrive.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 95,
+      "approved": false,
+      "farmer_address": "0x1234567890123456789012345678901234567890",
+      "submission_id": "116a7f10-d9dc-4957-9f87-c91a85bf8b19"
+    },
+    "3f3b941d-c016-41d6-8fc9-73479a8aa4c1": {
+      "filename": "20260130_173942_tree_2.jpg",
+      "ecosystem_type": "none",
+      "trees_detected": 0,
+      "vegetation_coverage": 0,
+      "estimated_co2_kg": 0,
+      "carbon_credits": 0,
+      "analysis_details": {
+        "note": "No vegetation detected in this image.",
+        "api_used": "gemini"
+      },
+      "confidence_score": 98,
+      "farmer_address": "bluecarbon_r9f45nd9d7vz88yy",
+      "submission_id": "3f3b941d-c016-41d6-8fc9-73479a8aa4c1",
+      "upload_time": "2026-01-30T17:39:45.239263"
+    },
+    "f85713db-428b-4349-895c-ed612df36802": {
+      "filename": "20260130_174002_tree_5.jpg",
+      "ecosystem_type": "none",
+      "trees_detected": 0,
+      "vegetation_coverage": 0,
+      "estimated_co2_kg": 0,
+      "carbon_credits": 0,
+      "analysis_details": {
+        "note": "No vegetation detected in this image.",
+        "api_used": "gemini"
+      },
+      "confidence_score": 100,
+      "farmer_address": "bluecarbon_r9f45nd9d7vz88yy",
+      "submission_id": "f85713db-428b-4349-895c-ed612df36802",
+      "upload_time": "2026-01-30T17:40:08.587351"
+    },
+    "a2bddc03-a92a-4238-9815-824602e4330d": {
+      "filename": "20260130_174141_tree_3.jpg",
+      "ecosystem_type": "none",
+      "trees_detected": 0,
+      "vegetation_coverage": 0,
+      "estimated_co2_kg": 0,
+      "carbon_credits": 0,
+      "analysis_details": {
+        "note": "No vegetation detected in this image.",
+        "api_used": "gemini"
+      },
+      "confidence_score": 95,
+      "farmer_address": "bluecarbon_r9f45nd9d7vz88yy",
+      "submission_id": "a2bddc03-a92a-4238-9815-824602e4330d",
+      "upload_time": "2026-01-30T17:41:44.646109"
+    },
+    "00983a2e-085f-4e12-bdb1-c182a590fe40": {
+      "filename": "20260130_174816_tree_3.jpg",
+      "ecosystem_type": "none",
+      "trees_detected": 0,
+      "vegetation_coverage": 0,
+      "estimated_co2_kg": 0,
+      "carbon_credits": 0,
+      "analysis_details": {
+        "note": "No vegetation detected in this image.",
+        "api_used": "gemini"
+      },
+      "confidence_score": 95,
+      "farmer_address": "bluecarbon_4ran79waha0ai72s",
+      "submission_id": "00983a2e-085f-4e12-bdb1-c182a590fe40",
+      "upload_time": "2026-01-30T17:48:18.773506"
+    },
+    "ab1b0371-cc3d-4eb9-b5b9-f4809ccc2ecc": {
+      "filename": "20260130_175329_tree_3.jpg",
+      "ecosystem_type": "none",
+      "trees_detected": 0,
+      "vegetation_coverage": 0,
+      "estimated_co2_kg": 0,
+      "carbon_credits": 0,
+      "analysis_details": {
+        "note": "No vegetation detected in this image.",
+        "api_used": "gemini"
+      },
+      "confidence_score": 95,
+      "farmer_address": "bluecarbon_acbcxa8poqtvlznc",
+      "submission_id": "ab1b0371-cc3d-4eb9-b5b9-f4809ccc2ecc",
+      "upload_time": "2026-01-30T17:53:32.212771"
+    },
+    "2183400f-c6af-4fa2-ada4-1288660fd9ec": {
+      "filename": "20260130_175547_tree_3.jpg",
+      "ecosystem_type": "none",
+      "trees_detected": 0,
+      "vegetation_coverage": 0,
+      "estimated_co2_kg": 0,
+      "carbon_credits": 0,
+      "analysis_details": {
+        "note": "No vegetation detected in this image.",
+        "api_used": "gemini"
+      },
+      "confidence_score": 95,
+      "farmer_address": "bluecarbon_ki9tdh0avhsny3fj",
+      "submission_id": "2183400f-c6af-4fa2-ada4-1288660fd9ec",
+      "upload_time": "2026-01-30T17:55:50.145653"
+    },
+    "6aef9fb9-c0c8-4b30-a662-a359332f33eb": {
+      "filename": "20260130_175745_tree_3.jpg",
+      "ecosystem_type": "none",
+      "trees_detected": 0,
+      "vegetation_coverage": 0,
+      "estimated_co2_kg": 0,
+      "carbon_credits": 0,
+      "analysis_details": {
+        "note": "No vegetation detected in this image.",
+        "api_used": "gemini"
+      },
+      "confidence_score": 95,
+      "farmer_address": "bluecarbon_rpdakipu6q6f2c0x",
+      "submission_id": "6aef9fb9-c0c8-4b30-a662-a359332f33eb",
+      "upload_time": "2026-01-30T17:57:49.229751"
+    },
+    "97ced160-a659-4b65-8ebf-ba41ccfb1712": {
+      "filename": "20260130_175849_tree_1.jpg",
+      "ecosystem_type": "none",
+      "trees_detected": 0,
+      "vegetation_coverage": 0,
+      "estimated_co2_kg": 0,
+      "carbon_credits": 0,
+      "analysis_details": {
+        "note": "No vegetation detected in this image.",
+        "api_used": "gemini"
+      },
+      "confidence_score": 95,
+      "farmer_address": "bluecarbon_rpdakipu6q6f2c0x",
+      "submission_id": "97ced160-a659-4b65-8ebf-ba41ccfb1712",
+      "upload_time": "2026-01-30T17:58:55.029055"
+    },
+    "33cccf7e-3222-4b33-99ff-647f1034b8da": {
+      "filename": "20260130_180752_tree_3.jpg",
+      "image_dimensions": "234x216",
+      "upload_time": "2026-01-30T18:07:55.364402",
+      "ecosystem_type": "coastal_wetland",
+      "vegetation_detected": true,
+      "trees_detected": 10,
+      "vegetation_coverage": 85,
+      "estimated_co2_kg": 137.7,
+      "carbon_credits": 0.1377,
+      "health_metrics": {
+        "vegetation_health_score": 90,
+        "coverage_percentage": 85
+      },
+      "analysis_details": {
+        "ecosystem_description": "Coastal wetlands and estuaries",
+        "analysis_notes": "The image shows a grove of mature trees with dense green foliage, bordering a grassy field. The trees appear healthy and vibrant, and the overall landscape suggests a thriving forest ecosystem.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 95,
+      "approved": false,
+      "farmer_address": "bluecarbon_3ykbcictjpen6qhq",
+      "submission_id": "33cccf7e-3222-4b33-99ff-647f1034b8da"
+    },
+    "fa12ed86-6813-43b6-b9be-705e830569e2": {
+      "filename": "20260130_180817_tree_1.jpg",
+      "image_dimensions": "276x183",
+      "upload_time": "2026-01-30T18:08:21.859508",
+      "ecosystem_type": "coastal_wetland",
+      "vegetation_detected": true,
+      "trees_detected": 1,
+      "vegetation_coverage": 95,
+      "estimated_co2_kg": 14.53,
+      "carbon_credits": 0.014535,
+      "health_metrics": {
+        "vegetation_health_score": 85,
+        "coverage_percentage": 95
+      },
+      "analysis_details": {
+        "ecosystem_description": "Coastal wetlands and estuaries",
+        "analysis_notes": "A solitary, mature tree stands on a grassy hill. The grass in the foreground is lush and green, appearing to be windblown. The tree has a full canopy of green leaves, indicating good health.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 95,
+      "approved": false,
+      "farmer_address": "bluecarbon_3ykbcictjpen6qhq",
+      "submission_id": "fa12ed86-6813-43b6-b9be-705e830569e2"
+    },
+    "6f0592e6-ec13-41c8-b4fe-6291d9517e9a": {
+      "filename": "20260130_180839_tree_5.jpg",
+      "image_dimensions": "3000x4500",
+      "upload_time": "2026-01-30T18:08:45.503408",
+      "ecosystem_type": "coastal_wetland",
+      "vegetation_detected": true,
+      "trees_detected": 10,
+      "vegetation_coverage": 95,
+      "estimated_co2_kg": 162.45,
+      "carbon_credits": 0.16245,
+      "health_metrics": {
+        "vegetation_health_score": 95,
+        "coverage_percentage": 95
+      },
+      "analysis_details": {
+        "ecosystem_description": "Coastal wetlands and estuaries",
+        "analysis_notes": "The image shows a large, healthy coniferous tree as the dominant feature, surrounded by lush green grass and other trees in the background. The vegetation appears vibrant and well-maintained, indicating a healthy forest or park environment.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 95,
+      "approved": false,
+      "farmer_address": "bluecarbon_3ykbcictjpen6qhq",
+      "submission_id": "6f0592e6-ec13-41c8-b4fe-6291d9517e9a"
+    },
+    "6be3c717-799d-45d9-ace3-33b8d36e37a4": {
+      "filename": "20260130_180901_tree_2.jpg",
+      "image_dimensions": "194x259",
+      "upload_time": "2026-01-30T18:09:04.861326",
+      "ecosystem_type": "coastal_wetland",
+      "vegetation_detected": true,
+      "trees_detected": 1,
+      "vegetation_coverage": 80,
+      "estimated_co2_kg": 12.24,
+      "carbon_credits": 0.01224,
+      "health_metrics": {
+        "vegetation_health_score": 85,
+        "coverage_percentage": 80
+      },
+      "analysis_details": {
+        "ecosystem_description": "Coastal wetlands and estuaries",
+        "analysis_notes": "A single large, healthy tree is prominently displayed in the center of the image. The surrounding area is covered in lush green grass, suggesting a healthy terrestrial ecosystem with significant vegetation.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 95,
+      "approved": false,
+      "farmer_address": "bluecarbon_3ykbcictjpen6qhq",
+      "submission_id": "6be3c717-799d-45d9-ace3-33b8d36e37a4"
+    },
+    "906eabb9-bd49-48d9-a02f-31859566e69f": {
+      "filename": "20260130_181118_tree.jpg",
+      "ecosystem_type": "none",
+      "trees_detected": 0,
+      "vegetation_coverage": 0,
+      "estimated_co2_kg": 0,
+      "carbon_credits": 0,
+      "analysis_details": {
+        "note": "No vegetation detected in this image.",
+        "api_used": "gemini"
+      },
+      "confidence_score": 95,
+      "farmer_address": "bluecarbon_tyba1sw02oi904bv",
+      "submission_id": "906eabb9-bd49-48d9-a02f-31859566e69f",
+      "upload_time": "2026-01-30T18:11:22.869517"
+    },
+    "8d27819e-6c61-48a5-8396-0fa9d5b1ed20": {
+      "filename": "20260130_181142_tree_5.jpg",
+      "ecosystem_type": "none",
+      "trees_detected": 0,
+      "vegetation_coverage": 0,
+      "estimated_co2_kg": 0,
+      "carbon_credits": 0,
+      "analysis_details": {
+        "note": "No vegetation detected in this image.",
+        "api_used": "gemini"
+      },
+      "confidence_score": 98,
+      "farmer_address": "bluecarbon_tyba1sw02oi904bv",
+      "submission_id": "8d27819e-6c61-48a5-8396-0fa9d5b1ed20",
+      "upload_time": "2026-01-30T18:11:48.947462"
+    },
+    "7f3f8b4e-6248-4f7f-b800-f6d24e154848": {
+      "filename": "20260130_181426_tree_test.jpg",
+      "image_dimensions": "275x183",
+      "upload_time": "2026-01-30T18:14:29.369370",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 4,
+      "vegetation_coverage": 15,
+      "estimated_co2_kg": 12.75,
+      "carbon_credits": 0.01275,
+      "health_metrics": {
+        "vegetation_health_score": 85,
+        "coverage_percentage": 15
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "The image clearly depicts a coastal environment with several mangrove trees growing in shallow water. The trees show healthy green foliage and well-developed prop roots, indicating a thriving mangrove ecosystem. The vegetation coverage is relatively sparse in the visible area, but the individual trees are robust.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 95,
+      "approved": false,
+      "farmer_address": "bluecarbon_507q9abuis5bdrv5",
+      "submission_id": "7f3f8b4e-6248-4f7f-b800-f6d24e154848"
+    },
+    "08f37cbb-7c20-4fbb-8075-8038982d6330": {
+      "filename": "20260130_182500_mangrove_t1.jpg",
+      "image_dimensions": "275x183",
+      "upload_time": "2026-01-30T18:25:03.023774",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 1,
+      "vegetation_coverage": 15,
+      "estimated_co2_kg": 3.19,
+      "carbon_credits": 0.003188,
+      "health_metrics": {
+        "vegetation_health_score": 85,
+        "coverage_percentage": 15
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "The image clearly depicts a single, mature mangrove tree growing in shallow, clear water. The tree has a robust canopy and visible prop roots characteristic of mangroves. The surrounding water appears to be a coastal environment. Some evidence of aquaculture infrastructure (stakes) is present.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 95,
+      "approved": false,
+      "farmer_address": "bluecarbon_cl41bi1jsq25ylpr",
+      "submission_id": "08f37cbb-7c20-4fbb-8075-8038982d6330"
+    },
+    "3527eea9-7e6d-41ee-ae90-1cc6d7c874dd": {
+      "filename": "20260130_182743_mangrove_t1.jpg",
+      "image_dimensions": "275x183",
+      "upload_time": "2026-01-30T18:27:46.103626",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 1,
+      "vegetation_coverage": 75,
+      "estimated_co2_kg": 16.88,
+      "carbon_credits": 0.016875,
+      "health_metrics": {
+        "vegetation_health_score": 90,
+        "coverage_percentage": 75
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "The image clearly depicts a solitary, mature mangrove tree situated in shallow, tidal water. The dense, green foliage indicates excellent health. The visible aerial roots and the brackish water environment strongly suggest a mangrove ecosystem. The presence of what appear to be stakes or markers in the water further hints at managed or studied coastal areas.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 95,
+      "approved": false,
+      "farmer_address": "bluecarbon_8fb598g031tmf8dc",
+      "submission_id": "3527eea9-7e6d-41ee-ae90-1cc6d7c874dd"
+    },
+    "684e475a-ab8e-4e2d-9aee-fe0f62f1f697": {
+      "filename": "20260130_182800_tree_test.jpg",
+      "image_dimensions": "275x183",
+      "upload_time": "2026-01-30T18:28:05.656866",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 5,
+      "vegetation_coverage": 30,
+      "estimated_co2_kg": 31.88,
+      "carbon_credits": 0.031875,
+      "health_metrics": {
+        "vegetation_health_score": 85,
+        "coverage_percentage": 30
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "The image clearly shows a coastal area with several mangrove trees growing in shallow water. The trees appear healthy with lush green foliage. The prominent aerial roots are characteristic of mangroves. The surrounding area shows water and a sandy/muddy shoreline, consistent with a mangrove habitat.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 95,
+      "approved": false,
+      "farmer_address": "bluecarbon_8fb598g031tmf8dc",
+      "submission_id": "684e475a-ab8e-4e2d-9aee-fe0f62f1f697"
+    },
+    "0ea697e5-98f4-4c26-89fb-baf3e0a2d8db": {
+      "filename": "20260130_182818_tree_test.jpg",
+      "image_dimensions": "275x183",
+      "upload_time": "2026-01-30T18:28:21.066691",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 5,
+      "vegetation_coverage": 15,
+      "estimated_co2_kg": 15.94,
+      "carbon_credits": 0.015938,
+      "health_metrics": {
+        "vegetation_health_score": 85,
+        "coverage_percentage": 15
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "The image clearly depicts a mangrove ecosystem with several mangrove trees growing in the intertidal zone. The vegetation appears healthy with lush green foliage. The root systems are visible, characteristic of mangroves.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 95,
+      "approved": false,
+      "farmer_address": "bluecarbon_cl41bi1jsq25ylpr",
+      "submission_id": "0ea697e5-98f4-4c26-89fb-baf3e0a2d8db"
+    },
+    "1ec399f5-0684-47f6-9cde-8627c96e94ca": {
+      "filename": "20260130_182915_mangove_t2.jpg",
+      "image_dimensions": "275x183",
+      "upload_time": "2026-01-30T18:29:18.410728",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 15,
+      "vegetation_coverage": 75,
+      "estimated_co2_kg": 253.12,
+      "carbon_credits": 0.253125,
+      "health_metrics": {
+        "vegetation_health_score": 90,
+        "coverage_percentage": 75
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "The image clearly shows a mangrove ecosystem with numerous mangrove trees growing in and around the water. The vegetation appears healthy and dense, covering a significant portion of the visible area, with clear water indicating a thriving environment. The trees are well-established and show lush green foliage.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 95,
+      "approved": false,
+      "farmer_address": "bluecarbon_8fb598g031tmf8dc",
+      "submission_id": "1ec399f5-0684-47f6-9cde-8627c96e94ca"
+    },
+    "97c9b41a-aa5b-4cbd-a6c1-6be2380d0524": {
+      "filename": "20260130_182936_mangove_t2.jpg",
+      "image_dimensions": "275x183",
+      "upload_time": "2026-01-30T18:29:39.494579",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 50,
+      "vegetation_coverage": 85,
+      "estimated_co2_kg": 956.25,
+      "carbon_credits": 0.95625,
+      "health_metrics": {
+        "vegetation_health_score": 90,
+        "coverage_percentage": 85
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "The image clearly shows a vibrant mangrove ecosystem. Numerous mangrove trees are visible, both as individual specimens in the foreground and as dense stands in the background. The water appears clear and shallow, typical of a mangrove environment. The vegetation is lush and green, indicating good health. The background hills are also covered in greenery, likely a continuation of the coastal vegetation.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 95,
+      "approved": false,
+      "farmer_address": "bluecarbon_cl41bi1jsq25ylpr",
+      "submission_id": "97c9b41a-aa5b-4cbd-a6c1-6be2380d0524"
+    },
+    "ccd1b2dd-57a4-4ead-9565-57c436bc8130": {
+      "filename": "20260130_183001_mangove_t2.jpg",
+      "image_dimensions": "275x183",
+      "upload_time": "2026-01-30T18:30:03.977409",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 50,
+      "vegetation_coverage": 70,
+      "estimated_co2_kg": 743.75,
+      "carbon_credits": 0.74375,
+      "health_metrics": {
+        "vegetation_health_score": 85,
+        "coverage_percentage": 70
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "The image clearly shows a mangrove ecosystem with numerous mangrove trees growing in shallow, clear water. The vegetation appears healthy and dense, with a significant portion of the visible area covered by trees.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 95,
+      "approved": false,
+      "farmer_address": "bluecarbon_cl41bi1jsq25ylpr",
+      "submission_id": "ccd1b2dd-57a4-4ead-9565-57c436bc8130"
+    },
+    "232992d2-28e5-4c31-ba3f-66291348cd89": {
+      "filename": "20260130_183016_mangove_t2.jpg",
+      "image_dimensions": "275x183",
+      "upload_time": "2026-01-30T18:30:19.329378",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 3,
+      "vegetation_coverage": 65,
+      "estimated_co2_kg": 43.88,
+      "carbon_credits": 0.043875,
+      "health_metrics": {
+        "vegetation_health_score": 90,
+        "coverage_percentage": 65
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "The image clearly shows a mangrove ecosystem with dense tree cover extending into the water. The water is clear, suggesting healthy conditions. The foreground features a prominent mangrove tree, and the background shows a larger, continuous stand of similar vegetation. The overall impression is one of a thriving blue carbon environment.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 95,
+      "approved": false,
+      "farmer_address": "bluecarbon_8fb598g031tmf8dc",
+      "submission_id": "232992d2-28e5-4c31-ba3f-66291348cd89"
+    },
+    "1f1f200f-c8a6-4701-92ad-b44471731b7b": {
+      "filename": "20260202_172604_mangrove_t1.jpg",
+      "image_dimensions": "275x183",
+      "upload_time": "2026-02-02T17:26:08.166749",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 1,
+      "vegetation_coverage": 75,
+      "estimated_co2_kg": 16.88,
+      "carbon_credits": 0.016875,
+      "health_metrics": {
+        "vegetation_health_score": 90,
+        "coverage_percentage": 75
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "The image clearly shows a single, mature mangrove tree growing in shallow, coastal water. The tree has a dense canopy of green leaves, indicating good health. Prop roots are visible at the base of the tree and extending into the water, a characteristic feature of mangroves. The surrounding water appears clear and shallow, typical of a mangrove environment. The presence of wooden stakes in the water may suggest aquaculture or some form of human intervention, but the primary focus is the healthy mangrove tree.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 95,
+      "approved": false,
+      "farmer_address": "bluecarbon_ro53blh1x7uzod1p",
+      "submission_id": "1f1f200f-c8a6-4701-92ad-b44471731b7b"
+    },
+    "89f44dc2-1dae-4c24-b820-64e9d12e87f1": {
+      "filename": "20260202_172618_mangove_t2.jpg",
+      "image_dimensions": "275x183",
+      "upload_time": "2026-02-02T17:26:21.268225",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 50,
+      "vegetation_coverage": 85,
+      "estimated_co2_kg": 1009.38,
+      "carbon_credits": 1.009375,
+      "health_metrics": {
+        "vegetation_health_score": 95,
+        "coverage_percentage": 85
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "The image clearly depicts a mangrove ecosystem with lush, healthy green trees growing in shallow, clear water. A dense background of mangroves covers a significant portion of the landscape, with scattered individual trees in the foreground. The water appears to be saline, consistent with a coastal mangrove environment.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 98,
+      "approved": false,
+      "farmer_address": "bluecarbon_ro53blh1x7uzod1p",
+      "submission_id": "89f44dc2-1dae-4c24-b820-64e9d12e87f1"
+    },
+    "d3e2b139-5b9f-4d3d-8988-ca9ff7fa467b": {
+      "filename": "20260202_173914_mangove_t2.jpg",
+      "image_dimensions": "275x183",
+      "upload_time": "2026-02-02T17:39:17.414908",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 50,
+      "vegetation_coverage": 75,
+      "estimated_co2_kg": 843.75,
+      "carbon_credits": 0.84375,
+      "health_metrics": {
+        "vegetation_health_score": 90,
+        "coverage_percentage": 75
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "The image clearly depicts a mangrove ecosystem with lush, green vegetation. Several individual mangrove trees are visible in the foreground and middle ground, with a dense expanse of mangroves forming the background shoreline and extending up the hills. The water is clear, and the vegetation appears healthy and vibrant.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 95,
+      "approved": false,
+      "farmer_address": "bluecarbon_91qmrn3etitpo21c",
+      "submission_id": "d3e2b139-5b9f-4d3d-8988-ca9ff7fa467b"
+    },
+    "200bbcfa-718a-4511-a849-5b122845f6e8": {
+      "filename": "20260202_205948_37203928_l-scaled.jpg",
+      "image_dimensions": "1113x742",
+      "upload_time": "2026-02-02T20:59:52.533726",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 1,
+      "vegetation_coverage": 60,
+      "estimated_co2_kg": 14.25,
+      "carbon_credits": 0.01425,
+      "health_metrics": {
+        "vegetation_health_score": 95,
+        "coverage_percentage": 60
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "A single, mature mangrove tree with extensive prop roots is visible, situated in clear blue water. The tree is lush and green, indicating good health. The surrounding water suggests a shallow coastal environment typical of mangrove habitats.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 98,
+      "approved": true,
+      "farmer_address": "bluecarbon_lk6ay57hqaij5ud1",
+      "submission_id": "200bbcfa-718a-4511-a849-5b122845f6e8",
+      "approval_time": "2026-02-02T21:00:24.757741"
+    },
+    "ec4514fc-1c1c-4e2e-a50f-cf6679d60dae": {
+      "filename": "20260202_210054_37203928_l-scaled.jpg",
+      "image_dimensions": "1113x742",
+      "upload_time": "2026-02-02T21:00:57.702872",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 1,
+      "vegetation_coverage": 85,
+      "estimated_co2_kg": 20.19,
+      "carbon_credits": 0.020188,
+      "health_metrics": {
+        "vegetation_health_score": 95,
+        "coverage_percentage": 85
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "The image clearly shows a mature mangrove tree with its distinctive prop roots exposed in the shallow, clear water. The tree has dense, green foliage, indicating good health and vitality. The surrounding water is calm, and the sky is partly cloudy.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 100,
+      "approved": true,
+      "farmer_address": "bluecarbon_ofh61hb4fdqddg8t",
+      "submission_id": "ec4514fc-1c1c-4e2e-a50f-cf6679d60dae",
+      "approval_time": "2026-02-02T21:01:27.307468"
+    },
+    "3f06ae04-a7ec-4202-8ce7-d7d48dcfd73f": {
+      "filename": "20260202_210247_Mangroves_at_sunset.jpg",
+      "image_dimensions": "1200x800",
+      "upload_time": "2026-02-02T21:02:51.841025",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 4,
+      "vegetation_coverage": 15,
+      "estimated_co2_kg": 12.75,
+      "carbon_credits": 0.01275,
+      "health_metrics": {
+        "vegetation_health_score": 85,
+        "coverage_percentage": 15
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "The image clearly shows mangrove trees with their characteristic prop roots in shallow water near the ocean. The vegetation appears healthy and vibrant, with lush green leaves.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 95,
+      "approved": false,
+      "farmer_address": "bluecarbon_ofh61hb4fdqddg8t",
+      "submission_id": "3f06ae04-a7ec-4202-8ce7-d7d48dcfd73f"
+    },
+    "dede1b1d-e436-4bfe-8b67-29da0d9f9f8a": {
+      "filename": "20260202_210345_AdobeStock_438880734.jpg",
+      "image_dimensions": "3000x2000",
+      "upload_time": "2026-02-02T21:03:56.271814",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 15,
+      "vegetation_coverage": 85,
+      "estimated_co2_kg": 302.81,
+      "carbon_credits": 0.302812,
+      "health_metrics": {
+        "vegetation_health_score": 95,
+        "coverage_percentage": 85
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "The image clearly shows a dense mangrove ecosystem with extensive aerial root systems. The vegetation appears lush and healthy, with a high percentage of coverage. The water body is navigable, suggesting a typical channel within a mangrove forest.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 98,
+      "approved": false,
+      "farmer_address": "bluecarbon_ofh61hb4fdqddg8t",
+      "submission_id": "dede1b1d-e436-4bfe-8b67-29da0d9f9f8a"
+    },
+    "ddefcc6e-7406-48c8-8af8-8edbac6e166b": {
+      "filename": "20260206_134305_Mangroves_at_sunset.jpg",
+      "image_dimensions": "1200x800",
+      "upload_time": "2026-02-06T13:43:12.247664",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 4,
+      "vegetation_coverage": 20,
+      "estimated_co2_kg": 18.0,
+      "carbon_credits": 0.018,
+      "health_metrics": {
+        "vegetation_health_score": 90,
+        "coverage_percentage": 20
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "The image clearly depicts a mangrove ecosystem with at least four individual mangrove trees visible. The vegetation appears healthy with lush green foliage and well-developed prop roots. The trees are situated at the edge of the water, indicating a coastal wetland environment characteristic of mangroves.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 95,
+      "approved": false,
+      "farmer_address": "bluecarbon_guzv0etmc6pk4q5r",
+      "submission_id": "ddefcc6e-7406-48c8-8af8-8edbac6e166b"
+    },
+    "c9da0600-f593-4413-a154-652e2a88a8b9": {
+      "filename": "20260206_140842_AdobeStock_438880734.jpg",
+      "image_dimensions": "3000x2000",
+      "upload_time": "2026-02-06T14:09:08.363959",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 15,
+      "vegetation_coverage": 85,
+      "estimated_co2_kg": 286.88,
+      "carbon_credits": 0.286875,
+      "health_metrics": {
+        "vegetation_health_score": 90,
+        "coverage_percentage": 85
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "The image clearly depicts a healthy mangrove ecosystem. The characteristic aerial roots (pneumatophores) are abundant and well-developed, indicating a thriving environment. The canopy is dense and lush green, suggesting good overall health and coverage. The water appears clear with reflections of the vegetation, typical of a calm mangrove channel.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 95,
+      "approved": false,
+      "farmer_address": "bluecarbon_jq3h2zptt5179d0k",
+      "submission_id": "c9da0600-f593-4413-a154-652e2a88a8b9"
+    },
+    "facfc922-fbfa-4133-8f7e-8fbc5a49eec0": {
+      "filename": "20260206_140900_AdobeStock_438880734.jpg",
+      "image_dimensions": "3000x2000",
+      "upload_time": "2026-02-06T14:09:27.283371",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 30,
+      "vegetation_coverage": 90,
+      "estimated_co2_kg": 641.25,
+      "carbon_credits": 0.64125,
+      "health_metrics": {
+        "vegetation_health_score": 95,
+        "coverage_percentage": 90
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "The image clearly depicts a dense mangrove forest with prominent prop roots extending into the water. The vegetation appears healthy and vibrant, indicating a thriving ecosystem. The water body is calm with reflections of the mangrove trees, characteristic of a mangrove swamp.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 98,
+      "approved": false,
+      "farmer_address": "bluecarbon_jq3h2zptt5179d0k",
+      "submission_id": "facfc922-fbfa-4133-8f7e-8fbc5a49eec0"
+    },
+    "3f620e8a-e552-4069-85b7-10d95b41b1c0": {
+      "filename": "20260206_140929_Mangroves_at_sunset.jpg",
+      "image_dimensions": "1200x800",
+      "upload_time": "2026-02-06T14:09:36.275911",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 4,
+      "vegetation_coverage": 25,
+      "estimated_co2_kg": 21.25,
+      "carbon_credits": 0.02125,
+      "health_metrics": {
+        "vegetation_health_score": 85,
+        "coverage_percentage": 25
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "The image clearly depicts a mangrove ecosystem with several individual mangrove trees situated in shallow coastal waters. The trees show healthy green foliage and extensive prop root systems characteristic of mangroves. There is some evidence of salt marsh or other coastal vegetation along the very edge of the water, but the dominant feature is the mangroves.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 95,
+      "approved": false,
+      "farmer_address": "bluecarbon_jq3h2zptt5179d0k",
+      "submission_id": "3f620e8a-e552-4069-85b7-10d95b41b1c0"
+    },
+    "e122f4a5-b59f-418d-bffd-0e56ac6ccfd7": {
+      "filename": "20260206_141131_images.jpeg",
+      "image_dimensions": "275x183",
+      "upload_time": "2026-02-06T14:11:34.567486",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 5,
+      "vegetation_coverage": 70,
+      "estimated_co2_kg": 78.75,
+      "carbon_credits": 0.07875,
+      "health_metrics": {
+        "vegetation_health_score": 90,
+        "coverage_percentage": 70
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "The image clearly shows mangrove trees with their characteristic prop roots submerged in shallow, clear water. The vegetation appears healthy and dense, covering a significant portion of the visible area. The background also suggests a larger mangrove forest.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 95,
+      "approved": false,
+      "farmer_address": "bluecarbon_jq3h2zptt5179d0k",
+      "submission_id": "e122f4a5-b59f-418d-bffd-0e56ac6ccfd7"
+    },
+    "fc6136fe-6908-4043-90cf-b010fb8b3db9": {
+      "filename": "20260206_141357_Mangroves-offf-Lamu_Peter-Prokosch-for-GRID-Arendel_CC-2.0_small-1200x800.jpg",
+      "image_dimensions": "1200x800",
+      "upload_time": "2026-02-06T14:14:04.160136",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 15,
+      "vegetation_coverage": 95,
+      "estimated_co2_kg": 302.81,
+      "carbon_credits": 0.302812,
+      "health_metrics": {
+        "vegetation_health_score": 85,
+        "coverage_percentage": 95
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "The image clearly depicts a dense mangrove forest with abundant prop roots visible in the intertidal zone. The vegetation appears lush and healthy, with vibrant green foliage dominating the scene. Several distinct mangrove trees are discernible, with some showing evidence of branching and dense canopy cover. The water body in the foreground suggests a coastal or estuarine environment characteristic of mangroves.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 98,
+      "approved": false,
+      "farmer_address": "bluecarbon_jq3h2zptt5179d0k",
+      "submission_id": "fc6136fe-6908-4043-90cf-b010fb8b3db9"
+    },
+    "effe0fc5-16de-42c0-a820-094a251df6a3": {
+      "filename": "20260206_141528_noaa-david_burdick-mangrove_forest.jpg",
+      "image_dimensions": "1200x758",
+      "upload_time": "2026-02-06T14:15:34.842708",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 15,
+      "vegetation_coverage": 85,
+      "estimated_co2_kg": 286.88,
+      "carbon_credits": 0.286875,
+      "health_metrics": {
+        "vegetation_health_score": 90,
+        "coverage_percentage": 85
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "The image clearly depicts a mangrove ecosystem with dense, healthy green foliage. The characteristic prop roots of mangrove trees are visible emerging from the water, indicating a tidal environment. The overall coverage is high, with very little open water visible between the trees.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 95,
+      "approved": false,
+      "farmer_address": "bluecarbon_jq3h2zptt5179d0k",
+      "submission_id": "effe0fc5-16de-42c0-a820-094a251df6a3"
+    },
+    "d0b6c168-920e-4de8-92af-4a5e96ebd1a0": {
+      "filename": "20260206_141556_noaa-david_burdick-mangrove_forest.jpg",
+      "image_dimensions": "1200x758",
+      "upload_time": "2026-02-06T14:16:03.034961",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 25,
+      "vegetation_coverage": 90,
+      "estimated_co2_kg": 534.38,
+      "carbon_credits": 0.534375,
+      "health_metrics": {
+        "vegetation_health_score": 95,
+        "coverage_percentage": 90
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "The image clearly shows a dense mangrove forest with numerous trees whose roots are partially submerged in water. The foliage appears lush and green, indicating good health. The ecosystem is dominated by this type of vegetation, with water channels running through it.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 98,
+      "approved": false,
+      "farmer_address": "bluecarbon_jq3h2zptt5179d0k",
+      "submission_id": "d0b6c168-920e-4de8-92af-4a5e96ebd1a0"
+    },
+    "a7e9d8dd-2844-4d07-bb5c-49d8604a1955": {
+      "filename": "20260206_141700_images.jpeg",
+      "image_dimensions": "259x194",
+      "upload_time": "2026-02-06T14:17:03.147066",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 50,
+      "vegetation_coverage": 95,
+      "estimated_co2_kg": 1009.38,
+      "carbon_credits": 1.009375,
+      "health_metrics": {
+        "vegetation_health_score": 85,
+        "coverage_percentage": 95
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "The image clearly shows a dense mangrove forest with numerous trees, prop roots, and a water body. The vegetation appears healthy and covers most of the visible area.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 98,
+      "approved": false,
+      "farmer_address": "bluecarbon_jq3h2zptt5179d0k",
+      "submission_id": "a7e9d8dd-2844-4d07-bb5c-49d8604a1955"
+    },
+    "5e78161a-4619-47b6-8782-be5ff63a41c1": {
+      "filename": "20260206_141833_cbd8ba03e8b35fd6979c23cbbd049071.jpg",
+      "ecosystem_type": "none",
+      "trees_detected": 0,
+      "vegetation_coverage": 0,
+      "estimated_co2_kg": 0,
+      "carbon_credits": 0,
+      "analysis_details": {
+        "note": "No vegetation detected in this image.",
+        "api_used": "gemini"
+      },
+      "confidence_score": 98,
+      "farmer_address": "bluecarbon_jq3h2zptt5179d0k",
+      "submission_id": "5e78161a-4619-47b6-8782-be5ff63a41c1",
+      "upload_time": "2026-02-06T14:18:36.540539"
+    },
+    "28952860-3f19-4814-b758-375740da2ea9": {
+      "filename": "20260206_141929_images_1.jpeg",
+      "ecosystem_type": "none",
+      "trees_detected": 0,
+      "vegetation_coverage": 0,
+      "estimated_co2_kg": 0,
+      "carbon_credits": 0,
+      "analysis_details": {
+        "note": "No vegetation detected in this image.",
+        "api_used": "gemini"
+      },
+      "confidence_score": 95,
+      "farmer_address": "bluecarbon_jq3h2zptt5179d0k",
+      "submission_id": "28952860-3f19-4814-b758-375740da2ea9",
+      "upload_time": "2026-02-06T14:19:32.655139"
+    },
+    "2e07f8cc-ba47-4759-b33d-448a4e98bd65": {
+      "filename": "20260206_141956_37203928_l-scaled.jpg",
+      "image_dimensions": "1113x742",
+      "upload_time": "2026-02-06T14:20:01.529551",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 1,
+      "vegetation_coverage": 85,
+      "estimated_co2_kg": 20.19,
+      "carbon_credits": 0.020188,
+      "health_metrics": {
+        "vegetation_health_score": 95,
+        "coverage_percentage": 85
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "The image clearly shows a single, healthy mangrove tree with extensive prop root systems characteristic of mangrove ecosystems. The tree is surrounded by water, and the overall vegetation appears vibrant and dense.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 98,
+      "approved": false,
+      "farmer_address": "bluecarbon_jq3h2zptt5179d0k",
+      "submission_id": "2e07f8cc-ba47-4759-b33d-448a4e98bd65"
+    },
+    "f4ce08ca-5702-45fc-aada-9bfd4fbc5865": {
+      "filename": "20260206_142029_AdobeStock_438880734.jpg",
+      "image_dimensions": "3000x2000",
+      "upload_time": "2026-02-06T14:20:53.024207",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 50,
+      "vegetation_coverage": 95,
+      "estimated_co2_kg": 1068.75,
+      "carbon_credits": 1.06875,
+      "health_metrics": {
+        "vegetation_health_score": 90,
+        "coverage_percentage": 95
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "The image clearly shows a dense mangrove forest with extensive aerial root systems and lush green foliage. The water body in the foreground is characteristic of a mangrove channel.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 98,
+      "approved": false,
+      "farmer_address": "bluecarbon_jq3h2zptt5179d0k",
+      "submission_id": "f4ce08ca-5702-45fc-aada-9bfd4fbc5865"
+    },
+    "2424013a-fa4a-4282-be95-9275029754cc": {
+      "filename": "20260206_142111_Mangroves_at_sunset.jpg",
+      "image_dimensions": "1200x800",
+      "upload_time": "2026-02-06T14:21:17.003265",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 4,
+      "vegetation_coverage": 15,
+      "estimated_co2_kg": 12.75,
+      "carbon_credits": 0.01275,
+      "health_metrics": {
+        "vegetation_health_score": 85,
+        "coverage_percentage": 15
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "The image clearly shows several mangrove trees growing directly in the water at the edge of the sea. The distinctive aerial root systems are visible. The vegetation appears healthy with lush green leaves on most of the trees. One tree appears to be dead or dying, contributing to a lower health score than if all were thriving.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 95,
+      "approved": false,
+      "farmer_address": "bluecarbon_jq3h2zptt5179d0k",
+      "submission_id": "2424013a-fa4a-4282-be95-9275029754cc"
+    },
+    "519ed87f-ea61-4e79-9b61-212f8f665de2": {
+      "filename": "20260206_144243_37203928_l-scaled.jpg",
+      "image_dimensions": "1113x742",
+      "upload_time": "2026-02-06T14:42:46.752123",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 1,
+      "vegetation_coverage": 30,
+      "estimated_co2_kg": 7.12,
+      "carbon_credits": 0.007125,
+      "health_metrics": {
+        "vegetation_health_score": 95,
+        "coverage_percentage": 30
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "A single, healthy mangrove tree is prominently displayed, with its characteristic prop roots emerging from the water. The tree has a full canopy of green leaves. The surrounding water is clear and blue, suggesting a shallow coastal environment typical of mangroves. The image captures a vibrant and healthy specimen.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 98,
+      "approved": true,
+      "farmer_address": "bluecarbon_q6zfsdb4ty7y2cc4",
+      "submission_id": "519ed87f-ea61-4e79-9b61-212f8f665de2",
+      "approval_time": "2026-02-06T14:43:28.840505"
+    },
+    "9ef4fff8-9244-428c-9a08-2eaf3e9f4d27": {
+      "filename": "20260206_144413_images_1.jpeg",
+      "ecosystem_type": "none",
+      "trees_detected": 0,
+      "vegetation_coverage": 0,
+      "estimated_co2_kg": 0,
+      "carbon_credits": 0,
+      "analysis_details": {
+        "note": "No vegetation detected in this image.",
+        "api_used": "gemini"
+      },
+      "confidence_score": 95,
+      "farmer_address": "bluecarbon_q6zfsdb4ty7y2cc4",
+      "submission_id": "9ef4fff8-9244-428c-9a08-2eaf3e9f4d27",
+      "upload_time": "2026-02-06T14:44:15.311883"
+    },
+    "acabc278-1bb7-4120-bac8-f159a51b4a28": {
+      "filename": "20260210_121431_images_1.jpeg",
+      "ecosystem_type": "none",
+      "trees_detected": 0,
+      "vegetation_coverage": 0,
+      "estimated_co2_kg": 0,
+      "carbon_credits": 0,
+      "analysis_details": {
+        "note": "No vegetation detected in this image.",
+        "api_used": "gemini"
+      },
+      "confidence_score": 95,
+      "farmer_address": "bluecarbon_tpevgop8qt7t3t8i",
+      "submission_id": "acabc278-1bb7-4120-bac8-f159a51b4a28",
+      "upload_time": "2026-02-10T12:14:35.070699"
+    },
+    "5664ce5d-e451-4428-bc30-4db9f03a54ad": {
+      "filename": "20260210_142807_images.jpeg",
+      "image_dimensions": "259x194",
+      "upload_time": "2026-02-10T14:28:10.325567",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 50,
+      "vegetation_coverage": 95,
+      "estimated_co2_kg": 1009.38,
+      "carbon_credits": 1.009375,
+      "health_metrics": {
+        "vegetation_health_score": 85,
+        "coverage_percentage": 95
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "The image clearly shows a dense mangrove forest with numerous trees and their characteristic prop roots visible in the muddy water. The vegetation appears healthy and lush, indicating a thriving ecosystem. The water body in the foreground is likely brackish or saltwater, typical of mangrove environments. The high density of trees and the presence of prop roots are strong indicators of a mangrove ecosystem.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 90,
+      "approved": true,
+      "farmer_address": "bluecarbon_wnmzzyme6espdhuq",
+      "submission_id": "5664ce5d-e451-4428-bc30-4db9f03a54ad",
+      "approval_time": "2026-02-10T14:28:32.201801"
+    },
+    "5b4d54c0-0944-4c50-acdc-f17823ffbffa": {
+      "filename": "20260210_160844_37203928_l-scaled.jpg",
+      "image_dimensions": "1113x742",
+      "upload_time": "2026-02-10T16:08:48.347630",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 1,
+      "vegetation_coverage": 45,
+      "estimated_co2_kg": 10.12,
+      "carbon_credits": 0.010125,
+      "health_metrics": {
+        "vegetation_health_score": 90,
+        "coverage_percentage": 45
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "The image clearly depicts a single mangrove tree with extensive prop roots submerged in clear, shallow water. The tree is lush and green, indicating good health. The surrounding water and distant landmass suggest a coastal environment suitable for mangrove growth.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 95,
+      "approved": false,
+      "farmer_address": "bluecarbon_wnmzzyme6espdhuq",
+      "submission_id": "5b4d54c0-0944-4c50-acdc-f17823ffbffa"
+    },
+    "fe125582-cf8e-4d5a-895f-b33f73ae97e5": {
+      "filename": "20260210_161705_37203928_l-scaled.jpg",
+      "image_dimensions": "1113x742",
+      "upload_time": "2026-02-10T16:17:08.518711",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 1,
+      "vegetation_coverage": 40,
+      "estimated_co2_kg": 9.5,
+      "carbon_credits": 0.0095,
+      "health_metrics": {
+        "vegetation_health_score": 95,
+        "coverage_percentage": 40
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "A single, mature mangrove tree with extensive prop roots is clearly visible, growing in shallow, clear water. The vegetation appears lush and healthy, with a dense canopy of green leaves. The surrounding water suggests a coastal or estuarine environment typical of mangrove habitats.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 98,
+      "approved": true,
+      "farmer_address": "bluecarbon_nq9odqdqbwp7g2cv",
+      "submission_id": "fe125582-cf8e-4d5a-895f-b33f73ae97e5",
+      "approval_time": "2026-02-10T16:17:51.238052"
+    },
+    "4af85ba0-12da-47be-9538-a53ccfa849f6": {
+      "filename": "20260210_161840_images_1.jpeg",
+      "ecosystem_type": "none",
+      "trees_detected": 0,
+      "vegetation_coverage": 0,
+      "estimated_co2_kg": 0,
+      "carbon_credits": 0,
+      "analysis_details": {
+        "note": "No vegetation detected in this image.",
+        "api_used": "gemini"
+      },
+      "confidence_score": 95,
+      "farmer_address": "bluecarbon_nq9odqdqbwp7g2cv",
+      "submission_id": "4af85ba0-12da-47be-9538-a53ccfa849f6",
+      "upload_time": "2026-02-10T16:18:42.115532"
+    },
+    "cd6e2e8b-6d99-4bad-8d91-37d6bb0dafcb": {
+      "filename": "20260211_131549_37203928_l-scaled.jpg",
+      "image_dimensions": "1113x742",
+      "upload_time": "2026-02-11T13:15:54.392178",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 1,
+      "vegetation_coverage": 15,
+      "estimated_co2_kg": 3.38,
+      "carbon_credits": 0.003375,
+      "health_metrics": {
+        "vegetation_health_score": 90,
+        "coverage_percentage": 15
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "The image clearly shows a single mangrove tree with its characteristic prop roots exposed above the water. The tree appears healthy with dense green foliage. The surrounding area is water, suggesting a coastal or estuarine environment where mangroves thrive. The vegetation coverage is calculated based on the visual footprint of the tree canopy relative to the visible water surface within the frame.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 95,
+      "approved": true,
+      "farmer_address": "bluecarbon_vam29znamaojek0h",
+      "submission_id": "cd6e2e8b-6d99-4bad-8d91-37d6bb0dafcb",
+      "approval_time": "2026-02-11T13:16:11.978055"
+    },
+    "10591905-0007-4b19-887e-f89f4bd320d5": {
+      "filename": "20260212_092517_37203928_l-scaled.jpg",
+      "image_dimensions": "1113x742",
+      "upload_time": "2026-02-12T09:25:27.115289",
+      "ecosystem_type": "mangrove",
+      "vegetation_detected": true,
+      "trees_detected": 1,
+      "vegetation_coverage": 70,
+      "estimated_co2_kg": 16.62,
+      "carbon_credits": 0.016625,
+      "health_metrics": {
+        "vegetation_health_score": 95,
+        "coverage_percentage": 70
+      },
+      "analysis_details": {
+        "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+        "analysis_notes": "A single, healthy mangrove tree is clearly visible, emerging from the water with extensive prop roots. The surrounding water appears clear and shallow near the roots, indicating a typical mangrove environment. The tree's canopy is full and green, suggesting good health.",
+        "api_used": "gemini",
+        "ai_models_used": [
+          "GEMINI Vision Model"
+        ]
+      },
+      "confidence_score": 100,
+      "approved": true,
+      "farmer_address": "bluecarbon_jaepg9mebhv3jz6f",
+      "submission_id": "10591905-0007-4b19-887e-f89f4bd320d5",
+      "approval_time": "2026-02-12T09:25:54.082969"
+    }
+  },
+  "farmers": {
+    "bluecarbon_demo123abc": {
+      "address": "bluecarbon_demo123abc",
+      "first_submission": "2025-10-04T22:37:11.562480",
+      "total_submissions": 1,
+      "total_credits_earned": 0.0,
+      "last_submission": "2025-10-04T22:37:11.562480"
+    },
+    "bluecarbon_demo456def": {
+      "address": "bluecarbon_demo456def",
+      "first_submission": "2025-10-04T22:37:11.569997",
+      "total_submissions": 1,
+      "total_credits_earned": 0.704,
+      "last_submission": "2025-10-04T22:37:11.569997"
+    },
+    "bluecarbon_wv7xgd8gzpiag9w5": {
+      "address": "bluecarbon_wv7xgd8gzpiag9w5",
+      "first_submission": "2025-12-03T17:35:34.225256",
+      "total_submissions": 4,
+      "total_credits_earned": 1.671284,
+      "last_submission": "2025-12-03T17:43:17.625611"
+    },
+    "bluecarbon_qruy6dtt865pmo7j": {
+      "address": "bluecarbon_qruy6dtt865pmo7j",
+      "first_submission": "2025-12-03T18:03:39.698471",
+      "total_submissions": 2,
+      "total_credits_earned": 0.0,
+      "last_submission": "2025-12-03T18:04:02.075496"
+    },
+    "bluecarbon_4vppocudizl2e03m": {
+      "address": "bluecarbon_4vppocudizl2e03m",
+      "first_submission": "2025-12-03T18:14:52.137190",
+      "total_submissions": 5,
+      "total_credits_earned": 0.0,
+      "last_submission": "2025-12-03T18:16:18.590905"
+    },
+    "bluecarbon_l3sdpq16u7s947i7": {
+      "address": "bluecarbon_l3sdpq16u7s947i7",
+      "first_submission": "2025-12-03T18:31:15.183581",
+      "total_submissions": 1,
+      "total_credits_earned": 0.027874,
+      "last_submission": "2025-12-03T18:31:15.183581"
+    },
+    "bluecarbon_k37ebf8n1yp7y9yj": {
+      "address": "bluecarbon_k37ebf8n1yp7y9yj",
+      "first_submission": "2026-01-30T16:08:09.288351",
+      "total_submissions": 1,
+      "total_credits_earned": 0.0,
+      "last_submission": "2026-01-30T16:08:09.288351"
+    },
+    "bluecarbon_xn7ub03b778lmnyp": {
+      "address": "bluecarbon_xn7ub03b778lmnyp",
+      "first_submission": "2026-01-30T16:20:39.362479",
+      "total_submissions": 4,
+      "total_credits_earned": 0.0,
+      "last_submission": "2026-01-30T16:21:49.443492"
+    },
+    "bluecarbon_umduqmsme4500u7v": {
+      "address": "bluecarbon_umduqmsme4500u7v",
+      "first_submission": "2026-01-30T16:25:23.499399",
+      "total_submissions": 2,
+      "total_credits_earned": 0.0,
+      "last_submission": "2026-01-30T16:25:37.702411"
+    },
+    "bluecarbon_o5xujf81tqei5pq5": {
+      "address": "bluecarbon_o5xujf81tqei5pq5",
+      "first_submission": "2026-01-30T17:12:16.212410",
+      "total_submissions": 4,
+      "total_credits_earned": 0.0,
+      "last_submission": "2026-01-30T17:21:58.045522"
+    },
+    "0x1234567890123456789012345678901234567890": {
+      "address": "0x1234567890123456789012345678901234567890",
+      "first_submission": "2026-01-30T17:24:36.148111",
+      "total_submissions": 3,
+      "total_credits_earned": 0.0,
+      "last_submission": "2026-01-30T17:38:38.373524"
+    },
+    "bluecarbon_hpz77l53an59ssm6": {
+      "address": "bluecarbon_hpz77l53an59ssm6",
+      "first_submission": "2026-01-30T17:32:20.635774",
+      "total_submissions": 1,
+      "total_credits_earned": 0.0,
+      "last_submission": "2026-01-30T17:32:20.635774"
+    },
+    "bluecarbon_r9f45nd9d7vz88yy": {
+      "address": "bluecarbon_r9f45nd9d7vz88yy",
+      "first_submission": "2026-01-30T17:39:45.239263",
+      "total_submissions": 3,
+      "total_credits_earned": 0.0,
+      "last_submission": "2026-01-30T17:41:44.646109"
+    },
+    "bluecarbon_4ran79waha0ai72s": {
+      "address": "bluecarbon_4ran79waha0ai72s",
+      "first_submission": "2026-01-30T17:48:18.773506",
+      "total_submissions": 1,
+      "total_credits_earned": 0.0,
+      "last_submission": "2026-01-30T17:48:18.773506"
+    },
+    "bluecarbon_acbcxa8poqtvlznc": {
+      "address": "bluecarbon_acbcxa8poqtvlznc",
+      "first_submission": "2026-01-30T17:53:32.212771",
+      "total_submissions": 1,
+      "total_credits_earned": 0.0,
+      "last_submission": "2026-01-30T17:53:32.212771"
+    },
+    "bluecarbon_ki9tdh0avhsny3fj": {
+      "address": "bluecarbon_ki9tdh0avhsny3fj",
+      "first_submission": "2026-01-30T17:55:50.145653",
+      "total_submissions": 1,
+      "total_credits_earned": 0.0,
+      "last_submission": "2026-01-30T17:55:50.145653"
+    },
+    "bluecarbon_rpdakipu6q6f2c0x": {
+      "address": "bluecarbon_rpdakipu6q6f2c0x",
+      "first_submission": "2026-01-30T17:57:49.229751",
+      "total_submissions": 2,
+      "total_credits_earned": 0.0,
+      "last_submission": "2026-01-30T17:58:55.029055"
+    },
+    "bluecarbon_3ykbcictjpen6qhq": {
+      "address": "bluecarbon_3ykbcictjpen6qhq",
+      "first_submission": "2026-01-30T18:07:55.364402",
+      "total_submissions": 4,
+      "total_credits_earned": 0.0,
+      "last_submission": "2026-01-30T18:09:04.861326"
+    },
+    "bluecarbon_tyba1sw02oi904bv": {
+      "address": "bluecarbon_tyba1sw02oi904bv",
+      "first_submission": "2026-01-30T18:11:22.869517",
+      "total_submissions": 2,
+      "total_credits_earned": 0.0,
+      "last_submission": "2026-01-30T18:11:48.947462"
+    },
+    "bluecarbon_507q9abuis5bdrv5": {
+      "address": "bluecarbon_507q9abuis5bdrv5",
+      "first_submission": "2026-01-30T18:14:29.369370",
+      "total_submissions": 1,
+      "total_credits_earned": 0.0,
+      "last_submission": "2026-01-30T18:14:29.369370"
+    },
+    "bluecarbon_cl41bi1jsq25ylpr": {
+      "address": "bluecarbon_cl41bi1jsq25ylpr",
+      "first_submission": "2026-01-30T18:25:03.023774",
+      "total_submissions": 4,
+      "total_credits_earned": 0.0,
+      "last_submission": "2026-01-30T18:30:03.977409"
+    },
+    "bluecarbon_8fb598g031tmf8dc": {
+      "address": "bluecarbon_8fb598g031tmf8dc",
+      "first_submission": "2026-01-30T18:27:46.103626",
+      "total_submissions": 4,
+      "total_credits_earned": 0.0,
+      "last_submission": "2026-01-30T18:30:19.329378"
+    },
+    "bluecarbon_ro53blh1x7uzod1p": {
+      "address": "bluecarbon_ro53blh1x7uzod1p",
+      "first_submission": "2026-02-02T17:26:08.166749",
+      "total_submissions": 2,
+      "total_credits_earned": 0.0,
+      "last_submission": "2026-02-02T17:26:21.268225"
+    },
+    "bluecarbon_91qmrn3etitpo21c": {
+      "address": "bluecarbon_91qmrn3etitpo21c",
+      "first_submission": "2026-02-02T17:39:17.414908",
+      "total_submissions": 1,
+      "total_credits_earned": 0.0,
+      "last_submission": "2026-02-02T17:39:17.414908"
+    },
+    "bluecarbon_lk6ay57hqaij5ud1": {
+      "address": "bluecarbon_lk6ay57hqaij5ud1",
+      "first_submission": "2026-02-02T20:59:52.533726",
+      "total_submissions": 1,
+      "total_credits_earned": 0.01425,
+      "last_submission": "2026-02-02T20:59:52.533726"
+    },
+    "bluecarbon_ofh61hb4fdqddg8t": {
+      "address": "bluecarbon_ofh61hb4fdqddg8t",
+      "first_submission": "2026-02-02T21:00:57.702872",
+      "total_submissions": 3,
+      "total_credits_earned": 0.020188,
+      "last_submission": "2026-02-02T21:03:56.271814"
+    },
+    "bluecarbon_guzv0etmc6pk4q5r": {
+      "address": "bluecarbon_guzv0etmc6pk4q5r",
+      "first_submission": "2026-02-06T13:43:12.247664",
+      "total_submissions": 1,
+      "total_credits_earned": 0.0,
+      "last_submission": "2026-02-06T13:43:12.247664"
+    },
+    "bluecarbon_jq3h2zptt5179d0k": {
+      "address": "bluecarbon_jq3h2zptt5179d0k",
+      "first_submission": "2026-02-06T14:09:08.363959",
+      "total_submissions": 13,
+      "total_credits_earned": 0.0,
+      "last_submission": "2026-02-06T14:21:17.003265"
+    },
+    "bluecarbon_q6zfsdb4ty7y2cc4": {
+      "address": "bluecarbon_q6zfsdb4ty7y2cc4",
+      "first_submission": "2026-02-06T14:42:46.752123",
+      "total_submissions": 2,
+      "total_credits_earned": 0.007125,
+      "last_submission": "2026-02-06T14:44:15.311883"
+    },
+    "bluecarbon_tpevgop8qt7t3t8i": {
+      "address": "bluecarbon_tpevgop8qt7t3t8i",
+      "first_submission": "2026-02-10T12:14:35.070699",
+      "total_submissions": 1,
+      "total_credits_earned": 0.0,
+      "last_submission": "2026-02-10T12:14:35.070699"
+    },
+    "bluecarbon_wnmzzyme6espdhuq": {
+      "address": "bluecarbon_wnmzzyme6espdhuq",
+      "first_submission": "2026-02-10T14:28:10.325567",
+      "total_submissions": 2,
+      "total_credits_earned": 1.009375,
+      "last_submission": "2026-02-10T16:08:48.347630"
+    },
+    "bluecarbon_nq9odqdqbwp7g2cv": {
+      "address": "bluecarbon_nq9odqdqbwp7g2cv",
+      "first_submission": "2026-02-10T16:17:08.518711",
+      "total_submissions": 2,
+      "total_credits_earned": 0.0095,
+      "last_submission": "2026-02-10T16:18:42.115532"
+    },
+    "bluecarbon_vam29znamaojek0h": {
+      "address": "bluecarbon_vam29znamaojek0h",
+      "first_submission": "2026-02-11T13:15:54.392178",
+      "total_submissions": 1,
+      "total_credits_earned": 0.003375,
+      "last_submission": "2026-02-11T13:15:54.392178"
+    },
+    "bluecarbon_jaepg9mebhv3jz6f": {
+      "address": "bluecarbon_jaepg9mebhv3jz6f",
+      "first_submission": "2026-02-12T09:25:27.115289",
+      "total_submissions": 1,
+      "total_credits_earned": 0.016625,
+      "last_submission": "2026-02-12T09:25:27.115289"
+    }
+  },
+  "statistics": {
+    "total_submissions": 82,
+    "total_approved": 12,
+    "total_credits_minted": 3.483596,
+    "total_farmers": 34
+  }
+}

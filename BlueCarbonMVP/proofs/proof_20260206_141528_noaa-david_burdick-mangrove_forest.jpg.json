@@ -1,0 +1,37 @@
+{
+  "original_filename": "noaa-david_burdick-mangrove_forest.jpg",
+  "unique_filename": "20260206_141528_noaa-david_burdick-mangrove_forest.jpg",
+  "file_hash": "0dc6ff5e6fb8731391dba74df6d6098e4c7f00e85c241f1ff1e0fb6fda03482c",
+  "analysis_results": {
+    "filename": "20260206_141528_noaa-david_burdick-mangrove_forest.jpg",
+    "image_dimensions": "1200x758",
+    "upload_time": "2026-02-06T14:15:34.842708",
+    "ecosystem_type": "mangrove",
+    "vegetation_detected": true,
+    "trees_detected": 15,
+    "vegetation_coverage": 85,
+    "estimated_co2_kg": 286.88,
+    "carbon_credits": 0.286875,
+    "health_metrics": {
+      "vegetation_health_score": 90,
+      "coverage_percentage": 85
+    },
+    "analysis_details": {
+      "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+      "analysis_notes": "The image clearly depicts a mangrove ecosystem with dense, healthy green foliage. The characteristic prop roots of mangrove trees are visible emerging from the water, indicating a tidal environment. The overall coverage is high, with very little open water visible between the trees.",
+      "api_used": "gemini",
+      "ai_models_used": [
+        "GEMINI Vision Model"
+      ]
+    },
+    "confidence_score": 95,
+    "approved": false,
+    "farmer_address": "bluecarbon_jq3h2zptt5179d0k",
+    "submission_id": "effe0fc5-16de-42c0-a820-094a251df6a3"
+  },
+  "timestamp": "2026-02-06T14:15:34.873871",
+  "version": "3.0_API_BASED",
+  "ai_models_used": [
+    "GEMINI Vision Model"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "original_filename": "Mangroves_at_sunset.jpg",
+  "unique_filename": "20260206_142111_Mangroves_at_sunset.jpg",
+  "file_hash": "613538846b8955d7cceb838b1b778f8197cacfcc67092d66b06add9056cd471f",
+  "analysis_results": {
+    "filename": "20260206_142111_Mangroves_at_sunset.jpg",
+    "image_dimensions": "1200x800",
+    "upload_time": "2026-02-06T14:21:17.003265",
+    "ecosystem_type": "mangrove",
+    "vegetation_detected": true,
+    "trees_detected": 4,
+    "vegetation_coverage": 15,
+    "estimated_co2_kg": 12.75,
+    "carbon_credits": 0.01275,
+    "health_metrics": {
+      "vegetation_health_score": 85,
+      "coverage_percentage": 15
+    },
+    "analysis_details": {
+      "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+      "analysis_notes": "The image clearly shows several mangrove trees growing directly in the water at the edge of the sea. The distinctive aerial root systems are visible. The vegetation appears healthy with lush green leaves on most of the trees. One tree appears to be dead or dying, contributing to a lower health score than if all were thriving.",
+      "api_used": "gemini",
+      "ai_models_used": [
+        "GEMINI Vision Model"
+      ]
+    },
+    "confidence_score": 95,
+    "approved": false,
+    "farmer_address": "bluecarbon_jq3h2zptt5179d0k",
+    "submission_id": "2424013a-fa4a-4282-be95-9275029754cc"
+  },
+  "timestamp": "2026-02-06T14:21:17.041242",
+  "version": "3.0_API_BASED",
+  "ai_models_used": [
+    "GEMINI Vision Model"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "original_filename": "tree_1.jpg",
+  "unique_filename": "20260130_175849_tree_1.jpg",
+  "file_hash": "91c63b8e0aef23fd42de96d22cabab1ef9e95a7ca69f497e40ed2f4a342279b1",
+  "analysis_results": {
+    "filename": "20260130_175849_tree_1.jpg",
+    "ecosystem_type": "none",
+    "trees_detected": 0,
+    "vegetation_coverage": 0,
+    "estimated_co2_kg": 0,
+    "carbon_credits": 0,
+    "analysis_details": {
+      "note": "No vegetation detected in this image.",
+      "api_used": "gemini"
+    },
+    "confidence_score": 95,
+    "farmer_address": "bluecarbon_rpdakipu6q6f2c0x",
+    "submission_id": "97ced160-a659-4b65-8ebf-ba41ccfb1712",
+    "upload_time": "2026-01-30T17:58:55.029055"
+  },
+  "timestamp": "2026-01-30T17:58:55.036056",
+  "version": "3.0_API_BASED",
+  "ai_models_used": []
+}

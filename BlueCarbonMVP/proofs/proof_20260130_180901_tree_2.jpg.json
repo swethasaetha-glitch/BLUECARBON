@@ -1,0 +1,37 @@
+{
+  "original_filename": "tree_2.jpg",
+  "unique_filename": "20260130_180901_tree_2.jpg",
+  "file_hash": "b43997d7b003e7b2f523789878e56d10160b3989bf8643d48d990ab5a3d5dc03",
+  "analysis_results": {
+    "filename": "20260130_180901_tree_2.jpg",
+    "image_dimensions": "194x259",
+    "upload_time": "2026-01-30T18:09:04.861326",
+    "ecosystem_type": "coastal_wetland",
+    "vegetation_detected": true,
+    "trees_detected": 1,
+    "vegetation_coverage": 80,
+    "estimated_co2_kg": 12.24,
+    "carbon_credits": 0.01224,
+    "health_metrics": {
+      "vegetation_health_score": 85,
+      "coverage_percentage": 80
+    },
+    "analysis_details": {
+      "ecosystem_description": "Coastal wetlands and estuaries",
+      "analysis_notes": "A single large, healthy tree is prominently displayed in the center of the image. The surrounding area is covered in lush green grass, suggesting a healthy terrestrial ecosystem with significant vegetation.",
+      "api_used": "gemini",
+      "ai_models_used": [
+        "GEMINI Vision Model"
+      ]
+    },
+    "confidence_score": 95,
+    "approved": false,
+    "farmer_address": "bluecarbon_3ykbcictjpen6qhq",
+    "submission_id": "6be3c717-799d-45d9-ace3-33b8d36e37a4"
+  },
+  "timestamp": "2026-01-30T18:09:04.867328",
+  "version": "3.0_API_BASED",
+  "ai_models_used": [
+    "GEMINI Vision Model"
+  ]
+}

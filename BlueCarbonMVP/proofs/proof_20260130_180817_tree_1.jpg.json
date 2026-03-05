@@ -1,0 +1,37 @@
+{
+  "original_filename": "tree_1.jpg",
+  "unique_filename": "20260130_180817_tree_1.jpg",
+  "file_hash": "91c63b8e0aef23fd42de96d22cabab1ef9e95a7ca69f497e40ed2f4a342279b1",
+  "analysis_results": {
+    "filename": "20260130_180817_tree_1.jpg",
+    "image_dimensions": "276x183",
+    "upload_time": "2026-01-30T18:08:21.859508",
+    "ecosystem_type": "coastal_wetland",
+    "vegetation_detected": true,
+    "trees_detected": 1,
+    "vegetation_coverage": 95,
+    "estimated_co2_kg": 14.53,
+    "carbon_credits": 0.014535,
+    "health_metrics": {
+      "vegetation_health_score": 85,
+      "coverage_percentage": 95
+    },
+    "analysis_details": {
+      "ecosystem_description": "Coastal wetlands and estuaries",
+      "analysis_notes": "A solitary, mature tree stands on a grassy hill. The grass in the foreground is lush and green, appearing to be windblown. The tree has a full canopy of green leaves, indicating good health.",
+      "api_used": "gemini",
+      "ai_models_used": [
+        "GEMINI Vision Model"
+      ]
+    },
+    "confidence_score": 95,
+    "approved": false,
+    "farmer_address": "bluecarbon_3ykbcictjpen6qhq",
+    "submission_id": "fa12ed86-6813-43b6-b9be-705e830569e2"
+  },
+  "timestamp": "2026-01-30T18:08:21.879854",
+  "version": "3.0_API_BASED",
+  "ai_models_used": [
+    "GEMINI Vision Model"
+  ]
+}

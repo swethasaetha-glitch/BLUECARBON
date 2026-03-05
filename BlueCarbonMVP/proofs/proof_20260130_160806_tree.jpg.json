@@ -1,0 +1,67 @@
+{
+  "original_filename": "tree.jpg",
+  "unique_filename": "20260130_160806_tree.jpg",
+  "file_hash": "a949412610fcafcc738880b4dcd5eb55dbc4fc67f00d14847dc539ef8eac70d5",
+  "analysis_results": {
+    "filename": "20260130_160806_tree.jpg",
+    "image_dimensions": "600x600",
+    "upload_time": "2026-01-30T16:08:09.288351",
+    "approved": false,
+    "ecosystem_type": "coastal_wetland",
+    "trees_detected": 8,
+    "vegetation_coverage": 42.95,
+    "detection_methods_used": 1,
+    "detected_objects": [],
+    "health_metrics": {
+      "overall_health_score": 69.87,
+      "health_category": "Good",
+      "vegetation_density": "Medium-High",
+      "greenness_index": 0.161,
+      "color_variance": 58.96,
+      "brightness_level": 145.88
+    },
+    "estimated_co2_kg": 138.41,
+    "carbon_credits": 0.145333,
+    "co2_rate_used": 18.0,
+    "health_multiplier": 0.989,
+    "coverage_multiplier": 0.972,
+    "ecosystem_bonus": 1.05,
+    "analysis_details": {
+      "detected_species": [
+        "Typha latifolia (Cattail)",
+        "Carex spp. (Sedge)",
+        "Scirpus spp. (Bulrush)"
+      ],
+      "health_indicators": {
+        "vegetation_density": "Medium-High",
+        "health_status": "Good",
+        "biodiversity_index": 0.81
+      },
+      "environmental_factors": {
+        "estimated_age": "10 years",
+        "carbon_sequestration_rate": "15 kg CO2/year per unit",
+        "ecosystem_services": [
+          "Carbon sequestration",
+          "Coastal protection",
+          "Biodiversity habitat",
+          "Water filtration"
+        ]
+      },
+      "ai_models_used": [
+        "Color-based analysis",
+        "OpenCV computer vision",
+        "ResNet50 deep learning"
+      ]
+    },
+    "confidence_score": 60,
+    "farmer_address": "bluecarbon_k37ebf8n1yp7y9yj",
+    "submission_id": "ebced25e-4f98-46f4-8381-0810cd6b2e81"
+  },
+  "timestamp": "2026-01-30T16:08:09.292348",
+  "version": "2.0_REAL_AI",
+  "ai_models_used": [
+    "Color-based analysis",
+    "OpenCV computer vision",
+    "ResNet50 deep learning"
+  ]
+}

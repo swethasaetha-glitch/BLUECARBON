@@ -1,0 +1,37 @@
+{
+  "original_filename": "mangrove_t1.jpg",
+  "unique_filename": "20260130_182500_mangrove_t1.jpg",
+  "file_hash": "117c3b3d4875b7e1fe9847d5c82029a20e255843880f851603c86eabf782e245",
+  "analysis_results": {
+    "filename": "20260130_182500_mangrove_t1.jpg",
+    "image_dimensions": "275x183",
+    "upload_time": "2026-01-30T18:25:03.023774",
+    "ecosystem_type": "mangrove",
+    "vegetation_detected": true,
+    "trees_detected": 1,
+    "vegetation_coverage": 15,
+    "estimated_co2_kg": 3.19,
+    "carbon_credits": 0.003188,
+    "health_metrics": {
+      "vegetation_health_score": 85,
+      "coverage_percentage": 15
+    },
+    "analysis_details": {
+      "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+      "analysis_notes": "The image clearly depicts a single, mature mangrove tree growing in shallow, clear water. The tree has a robust canopy and visible prop roots characteristic of mangroves. The surrounding water appears to be a coastal environment. Some evidence of aquaculture infrastructure (stakes) is present.",
+      "api_used": "gemini",
+      "ai_models_used": [
+        "GEMINI Vision Model"
+      ]
+    },
+    "confidence_score": 95,
+    "approved": false,
+    "farmer_address": "bluecarbon_cl41bi1jsq25ylpr",
+    "submission_id": "08f37cbb-7c20-4fbb-8075-8038982d6330"
+  },
+  "timestamp": "2026-01-30T18:25:03.034779",
+  "version": "3.0_API_BASED",
+  "ai_models_used": [
+    "GEMINI Vision Model"
+  ]
+}

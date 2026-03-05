@@ -1,0 +1,37 @@
+{
+  "original_filename": "AdobeStock_438880734.jpg",
+  "unique_filename": "20260202_210345_AdobeStock_438880734.jpg",
+  "file_hash": "6e2f3c236bdee9eb900e0eb4095848e8e075e9897353253bb83a381a32a32e9a",
+  "analysis_results": {
+    "filename": "20260202_210345_AdobeStock_438880734.jpg",
+    "image_dimensions": "3000x2000",
+    "upload_time": "2026-02-02T21:03:56.271814",
+    "ecosystem_type": "mangrove",
+    "vegetation_detected": true,
+    "trees_detected": 15,
+    "vegetation_coverage": 85,
+    "estimated_co2_kg": 302.81,
+    "carbon_credits": 0.302812,
+    "health_metrics": {
+      "vegetation_health_score": 95,
+      "coverage_percentage": 85
+    },
+    "analysis_details": {
+      "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+      "analysis_notes": "The image clearly shows a dense mangrove ecosystem with extensive aerial root systems. The vegetation appears lush and healthy, with a high percentage of coverage. The water body is navigable, suggesting a typical channel within a mangrove forest.",
+      "api_used": "gemini",
+      "ai_models_used": [
+        "GEMINI Vision Model"
+      ]
+    },
+    "confidence_score": 98,
+    "approved": false,
+    "farmer_address": "bluecarbon_ofh61hb4fdqddg8t",
+    "submission_id": "dede1b1d-e436-4bfe-8b67-29da0d9f9f8a"
+  },
+  "timestamp": "2026-02-02T21:03:56.329409",
+  "version": "3.0_API_BASED",
+  "ai_models_used": [
+    "GEMINI Vision Model"
+  ]
+}

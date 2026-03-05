@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blue Carbon MRV Platform - Enhanced Professional Edition</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://unpkg.com/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-water"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>Blue Carbon MRV</h1>
+                        <p>Enhanced Monitoring, Reporting & Verification Platform</p>
+                    </div>
+                </div>
+                <nav>
+                    <button class="nav-btn active" data-page="home">
+                        <i class="fas fa-home"></i>
+                        Home
+                    </button>
+                    <button class="nav-btn" data-page="farmer">
+                        <i class="fas fa-seedling"></i>
+                        Farmer Portal
+                    </button>
+                    <button class="nav-btn" data-page="nccr">
+                        <i class="fas fa-building-columns"></i>
+                        NCCR Portal
+                    </button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- HOME PAGE WITH ENHANCEMENTS -->
+        <section id="home-page" class="page active">
+            <div class="hero-section">
+                <div class="parallax-bg"></div>
+                <div class="content">
+                    <h1><i class="fas fa-water"></i> Blue Carbon MRV Platform</h1>
+                    <p>Advanced Monitoring, Reporting & Verification system for Blue Carbon ecosystems. Harness the power of AI and blockchain technology to verify carbon credits from mangrove forests, seagrass beds, and salt marshes.</p>
+                    <button class="cta-button" onclick="switchPage('farmer')">
+                        <i class="fas fa-rocket"></i>
+                        Get Started
+                    </button>
+                </div>
+            </div>
+
+            <!-- Did You Know Facts -->
+            <div class="fact-rotation" id="rotating-fact">
+                <div class="fact-text">Did you know? Mangrove forests can store up to 10 times more carbon per hectare than terrestrial forests!</div>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI-Powered Analysis 
+                        <span class="tooltip">
+                            <i class="fas fa-question-circle help-icon"></i>
+                            <span class="tooltiptext">Our advanced AI uses computer vision and machine learning to analyze satellite imagery and field photos, detecting vegetation density, species composition, and estimating carbon sequestration potential with 95% accuracy.</span>
+                        </span>
+                    </h3>
+                    <p>Upload satellite imagery or field photos of blue carbon ecosystems. Our advanced AI models detect and count vegetation, estimate biomass, and calculate carbon sequestration potential with high accuracy.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-link"></i>
+                    </div>
+                    <h3>Blockchain Verification 
+                        <span class="tooltip">
+                            <i class="fas fa-question-circle help-icon"></i>
+                            <span class="tooltiptext">All data is recorded on an immutable blockchain ledger using cryptographic hashing. This ensures transparency, prevents fraud, and eliminates double counting of carbon credits in compliance with international standards.</span>
+                        </span>
+                    </h3>
+                    <p>All carbon credit calculations are recorded on an immutable blockchain ledger, ensuring transparency, traceability, and preventing double counting of carbon credits in the blue carbon market.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-water"></i>
+                    </div>
+                    <h3>Blue Carbon Focus 
+                        <span class="tooltip">
+                            <i class="fas fa-question-circle help-icon"></i>
+                            <span class="tooltiptext">Blue carbon ecosystems include mangroves, seagrass beds, and salt marshes. These coastal environments sequester carbon in both biomass and sediments, storing it for centuries to millennia.</span>
+                        </span>
+                    </h3>
+                    <p>Specialized for coastal and marine ecosystems including mangroves, seagrass beds, and salt marshes. These ecosystems can sequester carbon up to 10x faster than terrestrial forests.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>MRV Compliance 
+                        <span class="tooltip">
+                            <i class="fas fa-question-circle help-icon"></i>
+                            <span class="tooltiptext">MRV stands for Monitoring, Reporting, and Verification. Our platform meets international standards including VERRA VCS, Gold Standard, and CDM methodologies for carbon credit certification.</span>
+                        </span>
+                    </h3>
+                    <p>Meets international standards for Monitoring, Reporting, and Verification (MRV) of carbon credits. Compatible with VERRA, Gold Standard, and other major carbon credit registries.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-building-columns"></i>
+                    </div>
+                    <h3>NCCR Integration</h3>
+                    <p>Seamlessly integrates with National Carbon Credit Registry (NCCR) systems for official verification and issuance of certified blue carbon credits at the national level.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Farmer Friendly</h3>
+                    <p>Easy-to-use interface for coastal farmers and community managers to submit ecosystem data and receive fair compensation for their blue carbon conservation efforts.</p>
+                </div>
+            </div>
+
+            <!-- FAQ Section -->
+            <div class="card">
+                <h2><i class="fas fa-question-circle"></i> Frequently Asked Questions</h2>
+                <div class="faq-section">
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <span>What is Blue Carbon?</span>
+                            <i class="fas fa-chevron-down faq-icon"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <div class="faq-answer-content">
+                                Blue carbon refers to carbon captured and stored by coastal and marine ecosystems like mangroves, seagrass beds, and salt marshes. These ecosystems are highly effective at sequestering carbon in both vegetation and sediments.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <span>How does the AI analysis work?</span>
+                            <i class="fas fa-chevron-down faq-icon"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <div class="faq-answer-content">
+                                Our AI uses computer vision and machine learning algorithms to analyze uploaded images, detecting vegetation patterns, estimating biomass, and calculating carbon sequestration potential based on scientific models and satellite data.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <span>What is MRV and why is it important?</span>
+                            <i class="fas fa-chevron-down faq-icon"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <div class="faq-answer-content">
+                                MRV stands for Monitoring, Reporting, and Verification. It's a framework that ensures carbon credits are legitimate, measurable, and additional. Our platform follows international MRV standards to guarantee credit quality.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <span>How are carbon credits calculated?</span>
+                            <i class="fas fa-chevron-down faq-icon"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <div class="faq-answer-content">
+                                Carbon credits are calculated based on vegetation density, species type, ecosystem health, and established carbon sequestration rates for different blue carbon ecosystems. Our AI applies scientific methodologies approved by international standards.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2><i class="fas fa-info-circle"></i> About Blue Carbon</h2>
+                <p>Blue carbon refers to the carbon captured and stored by coastal and marine ecosystems such as mangroves, seagrass beds, and salt marshes. These ecosystems are among the most effective carbon sinks on Earth, capable of sequestering carbon at rates up to 10 times higher than terrestrial forests.</p>
+                
+                <h3>Why Blue Carbon Matters:</h3>
+                <ul style="margin: 20px 0; padding-left: 30px; color: var(--gray-600); line-height: 1.8;">
+                    <li><strong>High Sequestration Rates:</strong> Blue carbon ecosystems can capture 2-4 times more carbon per hectare than tropical forests</li>
+                    <li><strong>Long-term Storage:</strong> Carbon can be stored in sediments for thousands of years</li>
+                    <li><strong>Co-benefits:</strong> Provides coastal protection, biodiversity habitat, and fisheries support</li>
+                    <li><strong>Climate Mitigation:</strong> Critical for achieving global climate targets under the Paris Agreement</li>
+                </ul>
+
+                <p>Our platform leverages cutting-edge technology to make blue carbon verification accessible, transparent, and scalable for communities worldwide.</p>
+            </div>
+        </section>
+
+        <!-- ENHANCED FARMER PORTAL -->
+        <section id="farmer-page" class="page">
+            <div class="card">
+                <h2><i class="fas fa-seedling"></i> Upload Blue Carbon Ecosystem Photo</h2>
+                
+                <!-- Enhanced Wallet Info -->
+                <div class="wallet-info">
+                    <div class="wallet-details">
+                        <p><strong>Wallet Address:</strong> <span id="wallet-address">Generating...</span></p>
+                        <p><strong>Last Analysis:</strong> <span id="last-analysis">Never</span></p>
+                        <p><strong>Total Submissions:</strong> <span id="total-submissions">0</span></p>
+                    </div>
+                    <div class="balance-display">
+                        <div class="balance-label">Carbon Credit Balance</div>
+                        <span id="token-balance">0.000</span>
+                        <small style="color: var(--gray-500);">Credits</small>
+                    </div>
+                </div>
+
+                <form id="upload-form">
+                    <!-- Enhanced Upload Area with Drag & Drop -->
+                    <div class="upload-area" id="upload-area">
+                        <input type="file" id="file-input" accept="image/*" required>
+                        <label for="file-input">
+                            <div class="upload-icon">
+                                <i class="fas fa-cloud-upload-alt"></i>
+                            </div>
+                            <span>Drag & drop or click to upload your blue carbon ecosystem image</span>
+                            <small>PNG, JPG up to 10MB • Supports mangroves, seagrass, salt marshes</small>
+                        </label>
+                    </div>
+
+                    <!-- Image Preview -->
+                    <div class="image-preview" id="image-preview">
+                        <img class="preview-image" id="preview-img" src="" alt="Preview">
+                        <div class="preview-details">
+                            <h4 id="preview-name">Image Preview</h4>
+                            <p id="preview-size">Size: 0 MB</p>
+                            <p id="preview-type">Type: -</p>
+                            <p id="preview-dimensions">Dimensions: -</p>
+                        </div>
+                        <button type="button" class="remove-image" onclick="removeImage()">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" id="analyze-btn" style="width: 100%;">
+                        <i class="fas fa-brain"></i>
+                        Analyze Ecosystem
+                    </button>
+                </form>
+
+                <!-- Enhanced Progress Tracker -->
+                <div id="progress-tracker" class="progress-tracker">
+                    <h3 style="margin-bottom: 24px; color: var(--gray-800);">
+                        <i class="fas fa-tasks"></i>
+                        Analysis Progress
+                    </h3>
+                    <div class="progress-steps">
+                        <div class="progress-line" id="progress-line"></div>
+                        <div class="step" id="step-upload">
+                            <div class="step-icon">
+                                <i class="fas fa-upload"></i>
+                            </div>
+                            <span class="step-label">Upload</span>
+                        </div>
+                        <div class="step" id="step-analyzing">
+                            <div class="step-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <span class="step-label">AI Analysis</span>
+                        </div>
+                        <div class="step" id="step-calculating">
+                            <div class="step-icon">
+                                <i class="fas fa-calculator"></i>
+                            </div>
+                            <span class="step-label">Calculating</span>
+                        </div>
+                        <div class="step" id="step-complete">
+                            <div class="step-icon">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <span class="step-label">Complete</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="loading" class="loading hidden">
+                    <div class="spinner"></div>
+                    <p>Analyzing blue carbon ecosystem with AI...</p>
+                </div>
+
+                <!-- Enhanced Results with Charts -->
+                <div id="results" class="results hidden">
+                    <h3><i class="fas fa-chart-bar"></i> Analysis Results</h3>
+                    <div class="result-grid">
+                        <div class="result-item">
+                            <span class="result-label">Vegetation Detected</span>
+                            <span class="result-value" id="trees-detected">0</span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-label">Estimated CO₂ (kg)</span>
+                            <span class="result-value" id="co2-amount">0</span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-label">Blue Carbon Credits</span>
+                            <span class="result-value" id="credits-amount">0</span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-label">Verification Status</span>
+                            <span class="result-value status-pending" id="status">Pending Approval</span>
+                            <div class="verification-progress">
+                                <div class="progress-bar" id="verification-bar" style="width: 33%;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- AI Confidence and Analysis Details -->
+                    <div class="chart-container">
+                        <div class="chart-title">
+                            <i class="fas fa-chart-pie"></i>
+                            Analysis Breakdown
+                        </div>
+                        <canvas id="analysis-chart" class="chart-canvas"></canvas>
+                    </div>
+
+                    <button onclick="refreshApprovalStatus()" class="btn btn-secondary" id="refresh-status-btn" style="width: 100%;">
+                        <i class="fas fa-sync-alt"></i>
+                        Refresh Verification Status
+                    </button>
+                </div>
+            </div>
+
+            <!-- Enhanced Transaction History with Chart -->
+            <div class="card">
+                <h2><i class="fas fa-history"></i> Transaction History</h2>
+                
+                <!-- Carbon Sequestration Timeline Chart -->
+                <div class="chart-container">
+                    <div class="chart-title">
+                        <i class="fas fa-chart-line"></i>
+                        Carbon Sequestration Timeline
+                    </div>
+                    <canvas id="timeline-chart" class="chart-canvas"></canvas>
+                </div>
+
+                <div id="transaction-history">
+                    <p class="empty-state">No transactions yet</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ENHANCED NCCR PORTAL -->
+        <section id="nccr-page" class="page">
+            <!-- NCCR Login Form (shown when not authenticated) -->
+            <div id="nccr-login-section" class="card">
+                <h2><i class="fas fa-lock"></i> NCCR Authentication Required</h2>
+                <p>Please login to access the National Carbon Credit Registry Portal</p>
+
+                <form id="ngo-login-form">
+                    <div class="form-group">
+                        <label for="ngo-username">Username:</label>
+                        <input type="text" id="ngo-username" required placeholder="Enter NCCR username">
+                    </div>
+                    <div class="form-group">
+                        <label for="ngo-password">Password:</label>
+                        <input type="password" id="ngo-password" required placeholder="Enter NCCR password">
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">
+                        <i class="fas fa-key"></i>
+                        Login to NCCR
+                    </button>
+                </form>
+
+                <div class="login-info">
+                    <small style="color: #666;">
+                        Default credentials: username: <code style="background: var(--primary-blue); color: white; padding: 4px 8px; border-radius: 4px; font-weight: 600;">government</code>, password: <code style="background: var(--primary-blue); color: white; padding: 4px 8px; border-radius: 4px; font-weight: 600;">government@123</code>
+                    </small>
+                </div>
+            </div>
+
+            <!-- NCCR Dashboard (shown when authenticated) -->
+            <div id="ngo-dashboard" class="hidden">
+                <div class="card">
+                    <div class="nccr-header">
+                        <h2><i class="fas fa-building-columns"></i> NCCR Dashboard</h2>
+                        <div class="nccr-user-info">
+                            <span>Welcome, <strong id="ngo-user-name">Government NCCR</strong></span>
+                            <button class="btn btn-secondary" id="ngo-logout-btn">
+                                <i class="fas fa-sign-out-alt"></i>
+                                Logout
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Enhanced Analytics Dashboard -->
+                <div class="card">
+                    <h2><i class="fas fa-chart-bar"></i> Analytics Dashboard</h2>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="stat-number" id="pending-submissions">0</div>
+                            <div class="stat-label">Pending Reviews</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <div class="stat-number" id="approved-submissions">0</div>
+                            <div class="stat-label">Approved Today</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-coins"></i>
+                            </div>
+                            <div class="stat-number" id="credits-minted">0</div>
+                            <div class="stat-label">Credits Minted</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="stat-number" id="active-farmers">0</div>
+                            <div class="stat-label">Active Farmers</div>
+                        </div>
+                    </div>
+
+                    <div class="chart-container">
+                        <div class="chart-title">
+                            <i class="fas fa-chart-pie"></i>
+                            Credit Distribution by Ecosystem Type
+                        </div>
+                        <canvas id="distribution-chart" class="chart-canvas"></canvas>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2><i class="fas fa-clipboard-list"></i> Pending Submissions</h2>
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px;">
+                        <button class="btn btn-secondary" id="refresh-btn">
+                            <i class="fas fa-sync-alt"></i>
+                            Refresh List
+                        </button>
+                        <div style="display: flex; gap: 12px; align-items: center;">
+                            <label for="filter-status" style="font-weight: 500; color: var(--gray-700);">Filter:</label>
+                            <select id="filter-status" style="padding: 8px 12px; border: 1px solid var(--gray-300); border-radius: 8px; font-family: var(--font-sans);">
+                                <option value="all">All Submissions</option>
+                                <option value="pending">Pending Only</option>
+                                <option value="approved">Approved Only</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div id="submissions-list">
+                        <div class="skeleton skeleton-card"></div>
+                        <div class="skeleton skeleton-card"></div>
+                        <div class="skeleton skeleton-card"></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2><i class="fas fa-link"></i> Blockchain Status</h2>
+                    <div class="blockchain-info">
+                        <div class="info-row">
+                            <span>Chain Length:</span>
+                            <span id="chain-length">0</span>
+                        </div>
+                        <div class="info-row">
+                            <span>Chain Valid:</span>
+                            <span id="chain-valid">Checking...</span>
+                        </div>
+                        <div class="info-row">
+                            <span>Total Credits Minted:</span>
+                            <span id="total-minted">0</span>
+                        </div>
+                        <div class="info-row">
+                            <span>Network Hash Rate:</span>
+                            <span id="hash-rate">Calculating...</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-secondary" id="view-chain-btn">
+                        <i class="fas fa-search"></i>
+                        View Full Blockchain
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal for Blockchain View -->
+    <div id="blockchain-modal" class="modal hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2><i class="fas fa-link"></i> Blockchain Explorer</h2>
+                <button class="close-btn" id="close-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body" id="blockchain-data">
+                <div class="skeleton skeleton-card"></div>
+                <div class="skeleton skeleton-card"></div>
+                <div class="skeleton skeleton-card"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+{
+  "original_filename": "Mangroves_at_sunset.jpg",
+  "unique_filename": "20260206_134305_Mangroves_at_sunset.jpg",
+  "file_hash": "613538846b8955d7cceb838b1b778f8197cacfcc67092d66b06add9056cd471f",
+  "analysis_results": {
+    "filename": "20260206_134305_Mangroves_at_sunset.jpg",
+    "image_dimensions": "1200x800",
+    "upload_time": "2026-02-06T13:43:12.247664",
+    "ecosystem_type": "mangrove",
+    "vegetation_detected": true,
+    "trees_detected": 4,
+    "vegetation_coverage": 20,
+    "estimated_co2_kg": 18.0,
+    "carbon_credits": 0.018,
+    "health_metrics": {
+      "vegetation_health_score": 90,
+      "coverage_percentage": 20
+    },
+    "analysis_details": {
+      "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+      "analysis_notes": "The image clearly depicts a mangrove ecosystem with at least four individual mangrove trees visible. The vegetation appears healthy with lush green foliage and well-developed prop roots. The trees are situated at the edge of the water, indicating a coastal wetland environment characteristic of mangroves.",
+      "api_used": "gemini",
+      "ai_models_used": [
+        "GEMINI Vision Model"
+      ]
+    },
+    "confidence_score": 95,
+    "approved": false,
+    "farmer_address": "bluecarbon_guzv0etmc6pk4q5r",
+    "submission_id": "ddefcc6e-7406-48c8-8af8-8edbac6e166b"
+  },
+  "timestamp": "2026-02-06T13:43:12.262991",
+  "version": "3.0_API_BASED",
+  "ai_models_used": [
+    "GEMINI Vision Model"
+  ]
+}

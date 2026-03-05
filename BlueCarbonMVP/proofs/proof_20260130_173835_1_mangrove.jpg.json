@@ -1,0 +1,37 @@
+{
+  "original_filename": "1_mangrove.jpg",
+  "unique_filename": "20260130_173835_1_mangrove.jpg",
+  "file_hash": "54c8e9ab7087c1046a5026b0e4384e9ac33b7fc405ab350ac201092dc1f24593",
+  "analysis_results": {
+    "filename": "20260130_173835_1_mangrove.jpg",
+    "image_dimensions": "1113x742",
+    "upload_time": "2026-01-30T17:38:38.373524",
+    "ecosystem_type": "mangrove",
+    "vegetation_detected": true,
+    "trees_detected": 1,
+    "vegetation_coverage": 75,
+    "estimated_co2_kg": 16.88,
+    "carbon_credits": 0.016875,
+    "health_metrics": {
+      "vegetation_health_score": 90,
+      "coverage_percentage": 75
+    },
+    "analysis_details": {
+      "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+      "analysis_notes": "The image clearly depicts a single, healthy mangrove tree with its characteristic aerial root system exposed in shallow, clear blue water. The dense green foliage indicates good health and vigor. The surrounding water and distant landmass suggest a coastal environment where mangroves thrive.",
+      "api_used": "gemini",
+      "ai_models_used": [
+        "GEMINI Vision Model"
+      ]
+    },
+    "confidence_score": 95,
+    "approved": false,
+    "farmer_address": "0x1234567890123456789012345678901234567890",
+    "submission_id": "116a7f10-d9dc-4957-9f87-c91a85bf8b19"
+  },
+  "timestamp": "2026-01-30T17:38:38.376785",
+  "version": "3.0_API_BASED",
+  "ai_models_used": [
+    "GEMINI Vision Model"
+  ]
+}

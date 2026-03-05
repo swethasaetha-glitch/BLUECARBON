@@ -1,0 +1,37 @@
+{
+  "original_filename": "tree_test.jpg",
+  "unique_filename": "20260130_182818_tree_test.jpg",
+  "file_hash": "9693f37eee96f0ac7231f75229a1802e9eaa5825240b63a3b1e38f50ee43f11f",
+  "analysis_results": {
+    "filename": "20260130_182818_tree_test.jpg",
+    "image_dimensions": "275x183",
+    "upload_time": "2026-01-30T18:28:21.066691",
+    "ecosystem_type": "mangrove",
+    "vegetation_detected": true,
+    "trees_detected": 5,
+    "vegetation_coverage": 15,
+    "estimated_co2_kg": 15.94,
+    "carbon_credits": 0.015938,
+    "health_metrics": {
+      "vegetation_health_score": 85,
+      "coverage_percentage": 15
+    },
+    "analysis_details": {
+      "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+      "analysis_notes": "The image clearly depicts a mangrove ecosystem with several mangrove trees growing in the intertidal zone. The vegetation appears healthy with lush green foliage. The root systems are visible, characteristic of mangroves.",
+      "api_used": "gemini",
+      "ai_models_used": [
+        "GEMINI Vision Model"
+      ]
+    },
+    "confidence_score": 95,
+    "approved": false,
+    "farmer_address": "bluecarbon_cl41bi1jsq25ylpr",
+    "submission_id": "0ea697e5-98f4-4c26-89fb-baf3e0a2d8db"
+  },
+  "timestamp": "2026-01-30T18:28:21.074694",
+  "version": "3.0_API_BASED",
+  "ai_models_used": [
+    "GEMINI Vision Model"
+  ]
+}

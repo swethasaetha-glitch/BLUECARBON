@@ -1,0 +1,29 @@
+{
+  "original_filename": "tree.jpg",
+  "unique_filename": "20260130_162523_tree.jpg",
+  "file_hash": "a949412610fcafcc738880b4dcd5eb55dbc4fc67f00d14847dc539ef8eac70d5",
+  "analysis_results": {
+    "filename": "20260130_162523_tree.jpg",
+    "image_dimensions": "600x600",
+    "upload_time": "2026-01-30T16:25:23.499399",
+    "ecosystem_type": "coastal_wetland",
+    "trees_detected": 27,
+    "vegetation_coverage": 7.18,
+    "estimated_co2_kg": 27.93,
+    "carbon_credits": 0.027926,
+    "health_metrics": {
+      "vegetation_health_score": 70
+    },
+    "analysis_details": {
+      "note": "Fallback analysis - API unavailable",
+      "method": "Basic image processing"
+    },
+    "confidence_score": 60,
+    "approved": false,
+    "farmer_address": "bluecarbon_umduqmsme4500u7v",
+    "submission_id": "c4095813-5ee2-4ec9-b336-35adeff5c6f9"
+  },
+  "timestamp": "2026-01-30T16:25:23.506395",
+  "version": "3.0_API_BASED",
+  "ai_models_used": []
+}

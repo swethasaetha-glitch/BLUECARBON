@@ -1,0 +1,37 @@
+{
+  "original_filename": "images.jpeg",
+  "unique_filename": "20260206_141131_images.jpeg",
+  "file_hash": "5fba821290c825fa5ee263b694a3f6bcaf41910580dbabe756618fca1d5294f1",
+  "analysis_results": {
+    "filename": "20260206_141131_images.jpeg",
+    "image_dimensions": "275x183",
+    "upload_time": "2026-02-06T14:11:34.567486",
+    "ecosystem_type": "mangrove",
+    "vegetation_detected": true,
+    "trees_detected": 5,
+    "vegetation_coverage": 70,
+    "estimated_co2_kg": 78.75,
+    "carbon_credits": 0.07875,
+    "health_metrics": {
+      "vegetation_health_score": 90,
+      "coverage_percentage": 70
+    },
+    "analysis_details": {
+      "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+      "analysis_notes": "The image clearly shows mangrove trees with their characteristic prop roots submerged in shallow, clear water. The vegetation appears healthy and dense, covering a significant portion of the visible area. The background also suggests a larger mangrove forest.",
+      "api_used": "gemini",
+      "ai_models_used": [
+        "GEMINI Vision Model"
+      ]
+    },
+    "confidence_score": 95,
+    "approved": false,
+    "farmer_address": "bluecarbon_jq3h2zptt5179d0k",
+    "submission_id": "e122f4a5-b59f-418d-bffd-0e56ac6ccfd7"
+  },
+  "timestamp": "2026-02-06T14:11:34.602198",
+  "version": "3.0_API_BASED",
+  "ai_models_used": [
+    "GEMINI Vision Model"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "original_filename": "mangrove_t1.jpg",
+  "unique_filename": "20260202_172604_mangrove_t1.jpg",
+  "file_hash": "117c3b3d4875b7e1fe9847d5c82029a20e255843880f851603c86eabf782e245",
+  "analysis_results": {
+    "filename": "20260202_172604_mangrove_t1.jpg",
+    "image_dimensions": "275x183",
+    "upload_time": "2026-02-02T17:26:08.166749",
+    "ecosystem_type": "mangrove",
+    "vegetation_detected": true,
+    "trees_detected": 1,
+    "vegetation_coverage": 75,
+    "estimated_co2_kg": 16.88,
+    "carbon_credits": 0.016875,
+    "health_metrics": {
+      "vegetation_health_score": 90,
+      "coverage_percentage": 75
+    },
+    "analysis_details": {
+      "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+      "analysis_notes": "The image clearly shows a single, mature mangrove tree growing in shallow, coastal water. The tree has a dense canopy of green leaves, indicating good health. Prop roots are visible at the base of the tree and extending into the water, a characteristic feature of mangroves. The surrounding water appears clear and shallow, typical of a mangrove environment. The presence of wooden stakes in the water may suggest aquaculture or some form of human intervention, but the primary focus is the healthy mangrove tree.",
+      "api_used": "gemini",
+      "ai_models_used": [
+        "GEMINI Vision Model"
+      ]
+    },
+    "confidence_score": 95,
+    "approved": false,
+    "farmer_address": "bluecarbon_ro53blh1x7uzod1p",
+    "submission_id": "1f1f200f-c8a6-4701-92ad-b44471731b7b"
+  },
+  "timestamp": "2026-02-02T17:26:08.173751",
+  "version": "3.0_API_BASED",
+  "ai_models_used": [
+    "GEMINI Vision Model"
+  ]
+}

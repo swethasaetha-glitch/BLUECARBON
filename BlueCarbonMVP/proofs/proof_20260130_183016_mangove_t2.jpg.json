@@ -1,0 +1,37 @@
+{
+  "original_filename": "mangove_t2.jpg",
+  "unique_filename": "20260130_183016_mangove_t2.jpg",
+  "file_hash": "dd37ce1caa72ab1ab21d28de8f6b70f19d47ccd4cb719476725ea1bc8041b866",
+  "analysis_results": {
+    "filename": "20260130_183016_mangove_t2.jpg",
+    "image_dimensions": "275x183",
+    "upload_time": "2026-01-30T18:30:19.329378",
+    "ecosystem_type": "mangrove",
+    "vegetation_detected": true,
+    "trees_detected": 3,
+    "vegetation_coverage": 65,
+    "estimated_co2_kg": 43.88,
+    "carbon_credits": 0.043875,
+    "health_metrics": {
+      "vegetation_health_score": 90,
+      "coverage_percentage": 65
+    },
+    "analysis_details": {
+      "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+      "analysis_notes": "The image clearly shows a mangrove ecosystem with dense tree cover extending into the water. The water is clear, suggesting healthy conditions. The foreground features a prominent mangrove tree, and the background shows a larger, continuous stand of similar vegetation. The overall impression is one of a thriving blue carbon environment.",
+      "api_used": "gemini",
+      "ai_models_used": [
+        "GEMINI Vision Model"
+      ]
+    },
+    "confidence_score": 95,
+    "approved": false,
+    "farmer_address": "bluecarbon_8fb598g031tmf8dc",
+    "submission_id": "232992d2-28e5-4c31-ba3f-66291348cd89"
+  },
+  "timestamp": "2026-01-30T18:30:19.335377",
+  "version": "3.0_API_BASED",
+  "ai_models_used": [
+    "GEMINI Vision Model"
+  ]
+}

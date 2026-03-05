@@ -1,0 +1,37 @@
+{
+  "original_filename": "Mangroves_at_sunset.jpg",
+  "unique_filename": "20260202_210247_Mangroves_at_sunset.jpg",
+  "file_hash": "613538846b8955d7cceb838b1b778f8197cacfcc67092d66b06add9056cd471f",
+  "analysis_results": {
+    "filename": "20260202_210247_Mangroves_at_sunset.jpg",
+    "image_dimensions": "1200x800",
+    "upload_time": "2026-02-02T21:02:51.841025",
+    "ecosystem_type": "mangrove",
+    "vegetation_detected": true,
+    "trees_detected": 4,
+    "vegetation_coverage": 15,
+    "estimated_co2_kg": 12.75,
+    "carbon_credits": 0.01275,
+    "health_metrics": {
+      "vegetation_health_score": 85,
+      "coverage_percentage": 15
+    },
+    "analysis_details": {
+      "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+      "analysis_notes": "The image clearly shows mangrove trees with their characteristic prop roots in shallow water near the ocean. The vegetation appears healthy and vibrant, with lush green leaves.",
+      "api_used": "gemini",
+      "ai_models_used": [
+        "GEMINI Vision Model"
+      ]
+    },
+    "confidence_score": 95,
+    "approved": false,
+    "farmer_address": "bluecarbon_ofh61hb4fdqddg8t",
+    "submission_id": "3f06ae04-a7ec-4202-8ce7-d7d48dcfd73f"
+  },
+  "timestamp": "2026-02-02T21:02:51.877032",
+  "version": "3.0_API_BASED",
+  "ai_models_used": [
+    "GEMINI Vision Model"
+  ]
+}

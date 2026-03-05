@@ -1,0 +1,37 @@
+{
+  "original_filename": "tree_5.jpg",
+  "unique_filename": "20260130_180839_tree_5.jpg",
+  "file_hash": "5713277d53603d31f6648480e1242a74ccdc19e79e30c613809fa2a3253b5dab",
+  "analysis_results": {
+    "filename": "20260130_180839_tree_5.jpg",
+    "image_dimensions": "3000x4500",
+    "upload_time": "2026-01-30T18:08:45.503408",
+    "ecosystem_type": "coastal_wetland",
+    "vegetation_detected": true,
+    "trees_detected": 10,
+    "vegetation_coverage": 95,
+    "estimated_co2_kg": 162.45,
+    "carbon_credits": 0.16245,
+    "health_metrics": {
+      "vegetation_health_score": 95,
+      "coverage_percentage": 95
+    },
+    "analysis_details": {
+      "ecosystem_description": "Coastal wetlands and estuaries",
+      "analysis_notes": "The image shows a large, healthy coniferous tree as the dominant feature, surrounded by lush green grass and other trees in the background. The vegetation appears vibrant and well-maintained, indicating a healthy forest or park environment.",
+      "api_used": "gemini",
+      "ai_models_used": [
+        "GEMINI Vision Model"
+      ]
+    },
+    "confidence_score": 95,
+    "approved": false,
+    "farmer_address": "bluecarbon_3ykbcictjpen6qhq",
+    "submission_id": "6f0592e6-ec13-41c8-b4fe-6291d9517e9a"
+  },
+  "timestamp": "2026-01-30T18:08:45.515405",
+  "version": "3.0_API_BASED",
+  "ai_models_used": [
+    "GEMINI Vision Model"
+  ]
+}

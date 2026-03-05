@@ -1,0 +1,37 @@
+{
+  "original_filename": "mangrove_t1.jpg",
+  "unique_filename": "20260130_182743_mangrove_t1.jpg",
+  "file_hash": "117c3b3d4875b7e1fe9847d5c82029a20e255843880f851603c86eabf782e245",
+  "analysis_results": {
+    "filename": "20260130_182743_mangrove_t1.jpg",
+    "image_dimensions": "275x183",
+    "upload_time": "2026-01-30T18:27:46.103626",
+    "ecosystem_type": "mangrove",
+    "vegetation_detected": true,
+    "trees_detected": 1,
+    "vegetation_coverage": 75,
+    "estimated_co2_kg": 16.88,
+    "carbon_credits": 0.016875,
+    "health_metrics": {
+      "vegetation_health_score": 90,
+      "coverage_percentage": 75
+    },
+    "analysis_details": {
+      "ecosystem_description": "Mangrove forests and coastal mangrove ecosystems",
+      "analysis_notes": "The image clearly depicts a solitary, mature mangrove tree situated in shallow, tidal water. The dense, green foliage indicates excellent health. The visible aerial roots and the brackish water environment strongly suggest a mangrove ecosystem. The presence of what appear to be stakes or markers in the water further hints at managed or studied coastal areas.",
+      "api_used": "gemini",
+      "ai_models_used": [
+        "GEMINI Vision Model"
+      ]
+    },
+    "confidence_score": 95,
+    "approved": false,
+    "farmer_address": "bluecarbon_8fb598g031tmf8dc",
+    "submission_id": "3527eea9-7e6d-41ee-ae90-1cc6d7c874dd"
+  },
+  "timestamp": "2026-01-30T18:27:46.115627",
+  "version": "3.0_API_BASED",
+  "ai_models_used": [
+    "GEMINI Vision Model"
+  ]
+}
